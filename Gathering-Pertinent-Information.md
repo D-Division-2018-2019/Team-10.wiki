@@ -22,10 +22,10 @@ Reliability
 Savings
 
 
-## **Existing Problem**
+## **Basic drawbacks based on existing solutions**
 The pick and place robots which are built require lot of capital investment, which ultimately becomes unaffordable for industrialists to purchase such robots. These robots are excellent in performing difficult tasks in shorter span of time but the one operating these robots should perceive lot of training and expertise for proper handling. The robots lack object sensation program which makes it more reliable on the operator. Robots are built using metals which make them huge and heavy hence their portability becomes an issue and turn them undesirable.
 
-## **DIY PROJECTS**
+## **Knowledge hub**
 1. http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
 Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 2. https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
