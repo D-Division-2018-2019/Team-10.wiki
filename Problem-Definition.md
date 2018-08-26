@@ -31,9 +31,9 @@ Proffesor Raghu
 
 5)User friendly
 
-#_** Priority comparition chart(PCC)**_
+#  Priority comparition chart(PCC)
 
-   ##_** VERSION 1 Problem Definition(including objectives)**_
+   ## VERSION 1 Problem Definition(including objectives)
    
 
 Design a locomotive pick and place robot for a cargo warehouse facility wich should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.
