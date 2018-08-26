@@ -1,2 +1,2 @@
 #                                                        PICK AND PLACE ROBOT
-  * * 
+  
