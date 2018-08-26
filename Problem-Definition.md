@@ -62,7 +62,7 @@ Design a locomotive pick and place robot for a cargo warehouse facility wich sho
 
   ## _**VERSION 2 Problem definition(including objectives and constraints)**_
 
-Design  locomotive pick and place robot for a cargo warehouse facility which should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.The robot shouldn't exceed the cost of Rs 4000 and weigh upto 2 kgs.It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g.The bot must be designed with dimensions of 15,10,10cm aquiring cuboidal shape.
+Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. The arm should exhibit 180 or 360 degrees of rotation.
 
 
 # _**FUNCTIONS**_
@@ -74,8 +74,7 @@ Design  locomotive pick and place robot for a cargo warehouse facility which sho
 
 ## _**VERSION 3 Problem definition(including objectives constraints and functions)**_
 
-
-Design  locomotive pick and place robot for a cargo warehouse facility which should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.The robot shouldn't exceed the cost of Rs 4000 and weigh upto 2 kgs.It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The bot must be designed with dimensions of 15cm,10cm,10cm aquiring cuboidal shape.The arm should exhibit 180/360 degrees rotation and pick up the boxes from the conveyor belt to the respective bins and visa versa.
+Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. The arm should exhibit 180 or 360 degrees of rotation and pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins.
 
 
 
