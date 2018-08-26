@@ -19,7 +19,6 @@ Speed
 
 Reliability
 
-Savings
 
 
 ## **Basic drawbacks based on existing solutions**
