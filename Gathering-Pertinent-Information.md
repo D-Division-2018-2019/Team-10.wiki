@@ -60,6 +60,10 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 **fig 4] Sensor**
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
+
+**fig 5] Controller**
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
