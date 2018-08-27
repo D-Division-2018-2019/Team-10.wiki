@@ -31,34 +31,16 @@ Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
 
-COMPONENTS    |         MECHANISM                                         |       LINKS
---------------|-----------------------------------------------------------|-----------------------------------------
-ROVER	      |   It is the main body of the robot consisting of          |  https://core-electronics.com.au/rover-5-robot-platform.html
-              |   several rigid bodies like a cylinder or a sphere        |  
-              |   ,joints and links. It is also known as a manipulator.	  | 
-              |                                                           |
---------------|-----------------------------------------------------------|-----------------------------------------------
-END EFFECTOR  |	It is the body connected to the last joint of the rover   |   https://www.honeybeerobotics.com/
-              |  which is used for the purpose of gripping or handling    |   portfolio/door-opening-gripper/
-              |  objects. It can be an analogy to the arm of a human being|
-	      |                                                           |
---------------|-----------------------------------------------------------|---------------------------------------
-ACTUATORS     |	They are the drivers of the robot.It actually actuates the|   https://www.rs-online.com/designspark/
-              |  robot. It can be any motor like servo motor,stepper motor|    how-to-decide-between-a-pneumatic-and
-              |  or pneumatic or hydraulic cylinders.                     |     -an-electric-actuator  
-              |                                                           |
---------------|-----------------------------------------------------------|----------------------------------------------
-SENSORS	      |They are used to sense the internal as well as the external|   1]https://www.flickr.com/photos/
-              |state to make sure the robot functions smoothly as a whole.|    intelfreepress/7791649188
-              |Sensors involve touch sensors, IR sensor, liquid sensor etc|
---------------|-----------------------------------------------------------|-------------------------------------------	                                                                 
-CONTROLLERS   |	It is used to control the actuators based on the sensor   |   https://en.wikipedia.org/
-              |  feedback and thus control the motion of each and every   |    wiki/Industrial_robot
-              |  joint and eventually the movement of the end effector.   |
---------------|-----------------------------------------------------------|-------------------------------------------	
-
-
-
-
-    
+COMPONENTS  |  WORKING        |                                            LINKS                    |
+------------|-----------------|---------------------------------------------------------------------|
+ROVER	    |  manipulator.   |   https://core-electronics.com.au/rover-5-robot-platform.html       |
+------------|-----------------|---------------------------------------------------------------------|
+END EFFECTOR| handling objects|     https://www.honeybeerobotics.com/portfolio/door-opening-gripper/|
+------------|-----------------|---------------------------------------------------------------------|
+ACTUATORS   |	  drivers     |https://www.rs-online.com/designspark/how-to-decide-between-a-pneumatic-and-an-electric-actuator    |
+------------|-----------------|---------------------------------------------------------------------|
+SENSORS	    |They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole                    |	1]https://www.flickr.com/photos/intelfreepress/7791649188 2]https://www.deviantart.com/iconprocontrols/art/Liquid-Level-sensors-753031951                     |
+------------|-----------------|---------------------------------------------------------------------|
+CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                       |  
+------------|-----------------|---------------------------------------------------------------------|                                            
 
