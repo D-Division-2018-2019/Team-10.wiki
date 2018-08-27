@@ -44,7 +44,7 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
 COMPONENTS  |  WORKING        |                                            LINKS                    |
 ------------|-----------------|---------------------------------------------------------------------|
-ROVER	    |  manipulator.   |   https://core-electronics.com.au/rover-5-robot-platform.html       |
+ROVER	    |  manipulator.   |   https://www.elprocus.com/pick-n-place-robot/                      |
 ------------|-----------------|---------------------------------------------------------------------|
 END EFFECTOR| handling objects|     https://www.honeybeerobotics.com/portfolio/door-opening-gripper/|
 ------------|-----------------|---------------------------------------------------------------------|
