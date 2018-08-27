@@ -42,7 +42,24 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 |SENSORS	    |They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole                |	1]https://www.flickr.com/photos/intelfreepress/7791649188 2]https://www.deviantart.com/iconprocontrols/art/Liquid-Level-sensors-753031951                            |
 |CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                             |  
                                      
-
+## **SUB-PARTS**
+Hardware Specifications
+	• AT89S52 (8051 Microcontroller) 
+	• Robotic Chassis 
+	• RF Tx Rx 
+	• DC Motor 
+	• Motor Driver IC 
+	• Vtg Regulator IC
+	• IC Socket 
+	• Resistors 
+	• Capacitors 
+	• Transistors 
+	• Cables & Connectors  
+	• Diodes 
+	• PCB 
+	• LED’s
+	• Push Button 
+	• Battery
 
 
 
