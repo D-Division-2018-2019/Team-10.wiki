@@ -7,15 +7,6 @@ Robots are highly automated mechanical manipulators controlled by computers. A r
 
 A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its original destiny.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.
 
-## **[2]History of industrial robotics**
-The earliest known industrial robot, conforming to the ISO definition was completed by "Bill" Griffith P. Taylor in 1937 and published in Meccano Magazine, March 1938.[4][5] The crane-like device was built almost entirely using Meccano parts, and powered by a single electric motor. Five axes of movement were possible, including grab and grab rotation. Automation was achieved using punched paper tape to energise solenoids, which would facilitate the movement of the crane's control levers. The robot could stack wooden blocks in pre-programmed patterns. The number of motor revolutions required for each desired movement was first plotted on graph paper. This information was then transferred to the paper tape, which was also driven by the robot's single motor. Chris Shute built a complete replica of the robot in 1997.
-
- [2]https://en.wikipedia.org/wiki/Industrial_robot
-[4] "An Automatic Block-Setting Crane". Meccano Magazine. Liverpool UK: Meccano. 23 (3): 172.       March 1938.
-[5]Jump up^ Taylor, Griffith P. (1995). Robin Johnson, ed. The Robot Gargantua. Gargantua: Constructor Quarterly.
-
-
-
 ## Benefits of Pick and Place
 Accuracy
 
@@ -55,3 +46,21 @@ SENSORS	    |They are used to sense the internal as well as the external state t
 CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                       |  
 ------------|-----------------|---------------------------------------------------------------------|                                            
 
+
+
+
+#  WORKING OF A PICK AND PLACE ROBOT
+
+A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot or a scara robot (fixed robots with 3 vertical axes rotary arms).
+
+A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
+The bottom or the base is attached with wheels which provide linear movement.
+The 1st rigid body is fixed and supports the second rigid body to which the end effector is provided.
+The 2nd rigid body is provided with movement in all 3 axes and has 3 degrees of freedom. It is connected to the 1st body with a rotational joint.
+The end effector should accommodate all 6 degrees of freedom, in order to reach all sides of the component, to take up position to any height.
+On a whole, the basic pick and place robot works as follows:
+The wheels underneath the base help to move the robot to the desired location.
+The rigid body supporting the end effector bends or straightens up to reach the position where the object is placed.
+The end effector picks up the object with a strong grip and places it at the desired position.
+Now that we have got a brief idea of the pick and place robot, the basic question is how it is actually controlled.
+A simple pick and place robot can be controlled by controlling the movement of its end effector. The motion can be using hydraulic motion, i.e. using hydraulic fluid under pressure to the drive the robot, or using pneumatic motion, i.e. using pressurized air to cause mechanical motion. However the most effective way is using motors to provide the required motion. The motors have to be controlled in order to provide required motion to the robot and the end effector.
