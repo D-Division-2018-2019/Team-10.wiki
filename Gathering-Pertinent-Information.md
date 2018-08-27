@@ -101,7 +101,9 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
 # 👍  DIRECT SOLUTION FOR OUR NEED STATEMENT
 
-## LINK 
+## LINK : 
+
+https://www.youtube.com/watch?v=2S8wkdNNmg8
 
 ## IMAGE  
 
@@ -123,8 +125,6 @@ The end effector picks up the object with a strong grip and places it at the des
 Now that we have got a brief idea of the pick and place robot, the basic question is how it is actually controlled.
 A simple pick and place robot can be controlled by controlling the movement of its end effector. The motion can be using hydraulic motion, i.e. using hydraulic fluid under pressure to the drive the robot, or using pneumatic motion, i.e. using pressurized air to cause mechanical motion. However the most effective way is using motors to provide the required motion. The motors have to be controlled in order to provide required motion to the robot and the end effector.
 
-### **A video on pick_and_place robot**
 
-https://www.youtube.com/watch?v=2S8wkdNNmg8
 
 
