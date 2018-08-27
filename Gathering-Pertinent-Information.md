@@ -5,7 +5,7 @@
 
 Robots are highly automated mechanical manipulators controlled by computers. A robot may appear like a human being or an animal or a simple electro-mechanical device. A robot may act under the direct control of a human (e.g. the robotic arm of a general pick and place robot) or autonomously under the control of a programmed computer.
 
-A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its original destiny.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.
+A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its original destiny.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.[1]
 
 ## 👍 _Benefits of Pick and Place_
 Accuracy
@@ -32,7 +32,7 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 4. https://www.youtube.com/watch?v=lu735ECpGXc
 5. https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 
-## 👍 **COMPONENTS AND THEIR MECHANISM**
+## 👍 **COMPONENTS AND THEIR MECHANISM**[4]
 
 
 |COMPONENTS    |    WORKING        |                                        LINKS                          |
@@ -93,9 +93,9 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
 2)MC Programming Language: Embedded C
    
-3)Arduino IDE
+3)Arduino IDE[2]
  
-4)MIT App Inventor
+4)MIT App Inventor[2]
 
 
 
@@ -124,6 +124,24 @@ The rigid body supporting the end effector bends or straightens up to reach the 
 The end effector picks up the object with a strong grip and places it at the desired position.
 Now that we have got a brief idea of the pick and place robot, the basic question is how it is actually controlled.
 A simple pick and place robot can be controlled by controlling the movement of its end effector. The motion can be using hydraulic motion, i.e. using hydraulic fluid under pressure to the drive the robot, or using pneumatic motion, i.e. using pressurized air to cause mechanical motion. However the most effective way is using motors to provide the required motion. The motors have to be controlled in order to provide required motion to the robot and the end effector.
+
+
+
+## 👍 👍 References
+[1]http://www.tal.co.in/applications-pick-and-place/   
+
+
+[2]https://en.wikipedia.org/wiki/ActivMedia_Robotics#/media/File:ActivMedia_Pioneer_3
+
+
+[3]
+
+
+[4]https://www.elprocus.com/pick-n-place-robot/  
+
+
+[5]
+
 
 
 
