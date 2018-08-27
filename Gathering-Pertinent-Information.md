@@ -7,6 +7,14 @@ Robots are highly automated mechanical manipulators controlled by computers. A r
 
 A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its original destiny.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.
 
+## **[2]History of industrial robotics**
+The earliest known industrial robot, conforming to the ISO definition was completed by "Bill" Griffith P. Taylor in 1937 and published in Meccano Magazine, March 1938.[4][5] The crane-like device was built almost entirely using Meccano parts, and powered by a single electric motor. Five axes of movement were possible, including grab and grab rotation. Automation was achieved using punched paper tape to energise solenoids, which would facilitate the movement of the crane's control levers. The robot could stack wooden blocks in pre-programmed patterns. The number of motor revolutions required for each desired movement was first plotted on graph paper. This information was then transferred to the paper tape, which was also driven by the robot's single motor. Chris Shute built a complete replica of the robot in 1997.
+
+ [2]https://en.wikipedia.org/wiki/Industrial_robot
+[4] "An Automatic Block-Setting Crane". Meccano Magazine. Liverpool UK: Meccano. 23 (3): 172.       March 1938.
+[5]Jump up^ Taylor, Griffith P. (1995). Robin Johnson, ed. The Robot Gargantua. Gargantua: Constructor Quarterly.
+
+
 
 ## Benefits of Pick and Place
 Accuracy
