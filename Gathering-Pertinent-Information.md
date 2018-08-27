@@ -47,6 +47,10 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 **fig 1] Rover**
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
+
+**fig 2] End Effector**
+
+![](https://honeybeerobotics.com/wp-content/uploads/2013/10/portfolio_doee.jpg)
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
