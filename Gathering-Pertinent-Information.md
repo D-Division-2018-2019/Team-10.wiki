@@ -51,6 +51,10 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 **fig 2] End Effector**
 
 ![](https://honeybeerobotics.com/wp-content/uploads/2013/10/portfolio_doee.jpg)
+
+**fig 3] Actuator**
+
+![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
