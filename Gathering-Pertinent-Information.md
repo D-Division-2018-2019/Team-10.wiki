@@ -43,23 +43,24 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 |CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                             |  
                                      
 ## **SUB-PARTS**
-Hardware Specifications
-	• AT89S52 (8051 Microcontroller) 
-	• Robotic Chassis 
-	• RF Tx Rx 
-	• DC Motor 
-	• Motor Driver IC 
-	• Vtg Regulator IC
-	• IC Socket 
-	• Resistors 
-	• Capacitors 
-	• Transistors 
-	• Cables & Connectors  
-	• Diodes 
-	• PCB 
-	• LED’s
-	• Push Button 
-	• Battery
+      |  COMPONENTS                      | MECHANISM  |       LINKS   |
+      |:--------------------------------:|:----------:|:-------------:|
+      |AT89S52 (8051 Microcontroller)    |            |               |
+      |Robotic Chassis                   |            |               |
+      |RF Tx Rx                          |            |               |
+      |DC Motor                          |            |               |
+      |Motor Driver IC                   |            |               |
+      |Vtg Regulator IC                  |            |               |
+      |IC Socket                         |            |               |
+      |Resistors                         |            |               |
+      |Capacitors                        |            |               |
+      |Transistors                       |            |               |
+      |Cables & Connectors               |            |               |
+      |Diodes                            |            |               |
+      |PCB                               |            |               |
+      |LED’s                             |            |               |
+      |Push Button                       |            |               |
+      |Battery                           |            |               |
 
 
 
