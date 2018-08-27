@@ -40,7 +40,13 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 |END EFFECTOR  | handling objects  |     https://www.honeybeerobotics.com/portfolio/door-opening-gripper/  |
 |ACTUATORS     |  drivers     |https://www.rs-online.com/designspark/how-to-decide-between-a-pneumatic-and-an-electric-actuator       |
 |SENSORS	    |They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole                |	1]https://www.flickr.com/photos/intelfreepress/7791649188 2]https://www.deviantart.com/iconprocontrols/art/Liquid-Level-sensors-753031951                            |
-|CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                             |  
+|CONTROLLERS |controls actuator|https://en.wikipedia.org/wiki/Industrial_robot                             | 
+
+## **Images of Some Important Components_** 
+
+**fig 1] Rover**
+
+![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
