@@ -103,7 +103,8 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
 ## LINK 
 
-## IMAGE 
+## IMAGE  
+
 
 ## AN OVERVIEW ON THE PROJECT
 
