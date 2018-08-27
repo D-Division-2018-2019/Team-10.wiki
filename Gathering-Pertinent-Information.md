@@ -30,6 +30,8 @@ Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 2. https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
 How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
+## **COMPONENTS AND THEIR MECHANISM**
+
 
 COMPONENTS  |  WORKING        |                                            LINKS                    |
 ------------|-----------------|---------------------------------------------------------------------|
