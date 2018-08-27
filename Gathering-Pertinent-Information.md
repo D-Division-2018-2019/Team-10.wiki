@@ -55,6 +55,10 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 **fig 3] Actuator**
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
+
+**fig 4] Sensor**
+
+![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
