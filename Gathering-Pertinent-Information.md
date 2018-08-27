@@ -37,6 +37,7 @@ The pick and place robots which are built require lot of capital investment, whi
 Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 2. https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
 How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
+3. http://www.owirobots.com/store/catalog/parts-and-accessories-10-1.html
 
 ## **COMPONENTS AND THEIR MECHANISM**
 
