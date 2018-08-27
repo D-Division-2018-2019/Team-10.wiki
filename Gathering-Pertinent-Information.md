@@ -104,3 +104,14 @@ The rigid body supporting the end effector bends or straightens up to reach the 
 The end effector picks up the object with a strong grip and places it at the desired position.
 Now that we have got a brief idea of the pick and place robot, the basic question is how it is actually controlled.
 A simple pick and place robot can be controlled by controlling the movement of its end effector. The motion can be using hydraulic motion, i.e. using hydraulic fluid under pressure to the drive the robot, or using pneumatic motion, i.e. using pressurized air to cause mechanical motion. However the most effective way is using motors to provide the required motion. The motors have to be controlled in order to provide required motion to the robot and the end effector.
+
+
+## _**SOFTWARE SPECIFICATIONS**_
+1)Keil uVision IDE
+
+2)MC Programming Language: Embedded C
+   
+3)Arduino IDE
+ 
+4)MIT App Inventor
+
