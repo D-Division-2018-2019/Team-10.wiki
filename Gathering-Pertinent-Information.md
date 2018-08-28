@@ -22,10 +22,21 @@ Reliability
 
 
 ## 👍 _Knowledge hub_
-1.  http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
-Android Mobile Phone Controlled Bluetooth Pick and Place Robot
-2.  https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
-How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
+1. REFERRED LINKS
+   
+   https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE 
+ 
+   How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
+   
+   
+   
+
+
+
+
+
+
+
 3.  https://www.youtube.com/watch?v=lu735ECpGXc
 4.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 5.  https://www.youtube.com/watch?v=5DF0G3qc4DY
@@ -38,7 +49,9 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 12. https://www.youtube.com/watch?v=hLB2WuPMel0  
 13. https://www.youtube.com/watch?v=YaVlJA9d9tc
 14. https://www.youtube.com/watch?v=_Cxmj_lWAt4 
- 
+ http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
+Android Mobile Phone Controlled Bluetooth Pick and Place Robot
+
 
 
 ## _Basic drawbacks based on existing solutions_
