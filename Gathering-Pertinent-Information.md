@@ -26,36 +26,57 @@ Speed
 Reliability
 
 
-
-
 ## 👍 _Knowledge hub_
-1. REFERRED LINKS
    
-   https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE 
+  1) https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE 
  
    How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
+
+
+  2) https://www.youtube.com/watch?v=lu735ECpGXc
+
+
+    Pick and place robotic arm
+
+
+  3)  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+
+    bluetooth controlled pick and place robot
+     
    
-   
-   
-
-
-
-
-
-
-
-3.  https://www.youtube.com/watch?v=lu735ECpGXc
-4.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 5.  https://www.youtube.com/watch?v=5DF0G3qc4DY
+
+    how to make robotic arm at home pick and place
+
+    
 6.  https://www.youtube.com/watch?v=kLvlf9kiry4
+
+    Make RC Robotic arm from cardboard and Dc Motor - Simple JCB Hydraulic (mini Excavator)
+
+
+
+    
 7.  https://www.youtube.com/watch?v=MPqUGUGXCVo 
-8.  https://www.youtube.com/watch?v=EuunISoaizk 
+
+    Robotic Arm DIY Kit
+
+   
+8.  https://www.youtube.com/watch?v=EuunISoaizk
+
+    PIC -- BASED COLOR AND SHAPE RECOGNITION: USING 3-LINK ROBOTIC ARM MANIPULATOR IN SEGREGATION
+
+
 9.  https://www.youtube.com/watch?v=gPu47Z3j4UM
-10. https://www.youtube.com/watch?v=QmWdp_pqCaE  
-11. https://www.youtube.com/watch?v=2ZzmK_egDuU  
-12. https://www.youtube.com/watch?v=hLB2WuPMel0  
-13. https://www.youtube.com/watch?v=YaVlJA9d9tc
-14. https://www.youtube.com/watch?v=_Cxmj_lWAt4 
+
+    Arduino Project - Robot Arm Control with a Potentiometer | Mert Arduino and tech
+
+    
+10. https://www.youtube.com/watch?v=QmWdp_pqCaE 
+
+    Pick and Place Robotic Arm
+
+     
+
  http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
 Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 
@@ -113,6 +134,7 @@ The pick and place robots which are built require lot of capital investment, whi
 
 
 ![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
+
 **fig 2] Robotic Chassis**
 
 
@@ -202,7 +224,6 @@ Aruduino uno(Rs 520 snapdea)
 
 
 [4]<http://nevonprojects.com/remote-controlled-pick-and-place-robotic-vehicle/>
-
 
    
 
