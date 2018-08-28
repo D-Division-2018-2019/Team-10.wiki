@@ -1,18 +1,19 @@
 #                                                        PICK AND PLACE ROBOT
 
-## Task to be performed
-
-Topic-PICK AND PLACE ROBOT
-
-## Task performed by
-
+## **_Designers_**
 
  Faizan ,Ashwin ,Rani , Nisarg , Sacheen
 
-## Client
-
+## _**Client**_
 
 Proffesor Raghu
+
+## _**Users**_
+
+
+
+
+
 
 
 # **Objectives based on literary survey and brainstorming session with the client**
