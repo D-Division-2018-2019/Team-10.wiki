@@ -1,17 +1,16 @@
-   # ****GATHERING PERTINENT INFORMATION****
+   # GATHERING PERTINENT INFORMATION
 
 
-   ## 👍 **INTRODUCTION**
- Automatic, laboursaving ,self reliant , automated all these words tally to a single meaning ROBOT. Robots are highly automated mechanical manipulators controlled by computers.These can be designed to operate either manually , semi automatic or autonomously under the control of a set of programs(e.g. the robotic arm of a general pick and place robot).[5]
+   ## 👍  INTRODUCTION    
 
-A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its desired position.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched .Such systems are sufficiently reliable and can be modified with the latest and upgraded tools and to exhibit multitasking skills according to the customers needs and requirements.They assure huge long term savings for the respective companies.[1] 
+Robots are highly automated mechanical manipulators controlled by computers. A robot may appear like a human being or an animal or a simple electro-mechanical device. A robot may act under the direct control of a human (e.g. the robotic arm of a general pick and place robot) or autonomously under the control of a programmed computer.
 
- ## 👍 _Benefits of Pick and Place_
+A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its desired position.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.[1]
 
-
+## 👍 _Benefits of Pick and Place_
 Accuracy
 
-Flexibility    
+Flexibility
 
 Affordability
 
@@ -25,14 +24,24 @@ Reliability
 The pick and place robots which are built require lot of capital investment, which ultimately becomes unaffordable for industrialists to purchase such robots. These robots are excellent in performing difficult tasks in shorter span of time but the one operating these robots should perceive lot of training and expertise for proper handling. The robots lack object sensation program which makes it more reliable on the operator. Robots are built using metals which make them huge and heavy hence their portability becomes an issue and turn them undesirable.
 
 ## 👍 _Knowledge hub_
-1. http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
-_**Android Mobile Phone Controlled Bluetooth Pick and Place Robot**_
-2. https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
-_**How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)**_
-3. http://www.owirobots.com/store/catalog/parts-and-accessories-10-1.html
+1.  http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
+Android Mobile Phone Controlled Bluetooth Pick and Place Robot
+2.  https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
+How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
+3.  http://www.owirobots.com/store/catalog/parts-and-accessories-10-1.html
+4.  https://www.youtube.com/watch?v=lu735ECpGXc
+5.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+6.  https://www.youtube.com/watch?v=5DF0G3qc4DY
+7.  https://www.youtube.com/watch?v=kLvlf9kiry4
+8.  https://www.youtube.com/watch?v=MPqUGUGXCVo  
+9.  https://www.youtube.com/watch?v=gPu47Z3j4UM
+10. https://www.youtube.com/watch?v=QmWdp_pqCaE  
+11. https://www.youtube.com/watch?v=2ZzmK_egDuU  
+12  https://www.youtube.com/watch?v=hLB2WuPMel0  
+13. https://www.youtube.com/watch?v=YaVlJA9d9tc
+14. https://www.youtube.com/watch?v=_Cxmj_lWAt4 
+15. https://www.youtube.com/watch?v=EuunISoaizk
 
-4. https://www.youtube.com/watch?v=lu735ECpGXc
-5. https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 
 ## 👍 **COMPONENTS AND THEIR MECHANISM**[3]
 
@@ -47,25 +56,25 @@ _**How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)*
 
 ## **Images of Some Important Components_** 
 
-**fig 1] Rover**
-
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
 
-**fig 2] End Effector**
+**fig 1] Rover**
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
-**fig 3] Actuator**
+**fig 2] End Effector**
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
-**fig 4] Sensor**
+**fig 3] Actuator**
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
-**fig 5] Controller**
+**fig 4] Sensor**
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
+
+**fig 5] Controller**
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
@@ -90,33 +99,33 @@ _**How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)*
 
 ### Sub components
 
- **fig 1] AT89S52 (8051 Microcontroller)**
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg)
 
-**fig 2] Robotic Chassis**
+**fig 1] AT89S52 (8051 Microcontroller)**
 
 ![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 
-**fig 3]RF Tx Rx**
+**fig 2] Robotic Chassis**
 
 ![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
 
-**fig 4]DC Motor**
+**fig 3]RF Tx Rx**
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
 
-**fig 5]Motor Driver IC**
+**fig 4]DC Motor**
 
 ![](https://media.rs-online.com/t_large/F1891217-01.jpg)
 
-**fig 6]Vtg Regulator IC**
+**fig 5]Motor Driver IC**
 
 ![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 
-**fig 7]IC Socket**
+**fig 6]Vtg Regulator IC**
 
 ![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
+
+**fig 7]IC Socket**
 
 
 ## _**SOFTWARE SPECIFICATIONS**_
@@ -173,7 +182,6 @@ Aruduino uno(Rs 520 snapdea)
 
 
 ## 👍 👍 References
-
 [1]http://www.tal.co.in/applications-pick-and-place/   
 
 
@@ -185,7 +193,14 @@ Aruduino uno(Rs 520 snapdea)
 
 [4]<http://nevonprojects.com/remote-controlled-pick-and-place-robotic-vehicle/>
 
-[5]https://www.merriam-webster.com/thesaurus/robotic
+
+   
+
+
+
+
+
+
 
 
 
