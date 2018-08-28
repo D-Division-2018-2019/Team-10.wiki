@@ -78,22 +78,17 @@ Design a locomotive pick and place robot for a cargo warehouse facility wich sho
 
 3)Robot should lift the load within the range of 10gm to 20gm.
 
+4)Budget-Rs 4000.
 
-4)Arm rotation-180/360 degree.
+5)Shape of objects-Circular or rectangular.
 
-
-5)Budget-Rs 4000.
-
-
-6)Shape of objects-Circular or rectangular.
-
-7)Range of operation-2 meters
+6)Range of operation-2 meters
 
 
 
   ## _**VERSION 2 Problem definition(including objectives and constraints)**_
 
-Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. The arm should exhibit 180 or 360 degrees of rotation.
+Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. 
 
 
 # _**FUNCTIONS**_
