@@ -328,16 +328,25 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 
 ## Cost estimation
-Chassis with 4 tyres(Rs 150)
 
-
-Pick and place setup (Rs 450)
-
-
-H-brigde or motor drive(Rs 120)
-
-
-Aruduino uno(Rs 520 snapdea)
+|COMPONENTS	                |COST IN RS.|		  LINKS                                                       |
+|:-----------------------------:|:---------:|:-----------------------------------------------------------------------:|
+|AT89S52 (8051 Microcontroller)	| 195	    |  https://www.tme.eu/en/details/at89s52-24pu/8-bit-8051-family/microchip-atmel/?brutto=1&gclid=CjwKCAjw5ZPcBRBkEiwA-avvkySP6rdkx9icysSVTsYX4SceYVpo4wT0zQ1qeHnIn90LUW1NrShKthoCOjcQAvD_BwE     |
+|Robotic Chassis                | 252	    |	  http://www.nex-robotics.com/robot-chassis.html                      |
+|RF Tx Rx	                | 103	    |	  https://robu.in/product/433mhz-tx-rx-module/?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk4z0EWj_LFkJWs7KgyA2tyS-kCspdG7gJZWImSW903A88f_Pz4WFTBoCUgkQAvD_BwE                                                |
+|DC Motor	                |157	    |	  https://robu.in/product/dc-motor-500rpm-12volts/?gclid=CjwKCAjw5ZPcBRBkEiwA-avvkwDiirgvXSwXqqNHv0VXpE1yKPG-TEOTq63DcxDx2muv6Ub54cDRkhoCQq0QAvD_BwE                     |
+|Motor Driver IC	        |191	    |	  https://www.banggood.com/MINI-L293D-Arduino-Motor-Drive-Expansion-Board-Mini-L293D-Motor-Drive-Module-p-1202756.html? gmcCountry=IN&currency=INR&createTmp=1&utm_source=googleshopping&utm_medium=cpc_elc&utm_content=frank&utm_campaign=pla-ele-in-pc-0428&gclid=CjwKCAjw5ZPcBRBkEiwAavvkw5zxtYw8GR1ZDpdz12EAOdEuTOHdkUEOVn1Z0pfiAmtYqaPY_fw9BoC4dMQAvD_BwE&cur_warehouse=CN|
+|Vtg Regulator IC	        | 50	    |	https://www.tanotis.com/products/genuine-sparkfun-voltage-regulator-3-3v?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk65R2Qhp4fsG9ljKtOeBvNSsehZ7e47GN5AQoM0hpsOUX1lpxuI1AhoC4tQQAvD_BwE                     |
+|IC Socket	                | 05	    |	https://www.electroncomponents.com/24pin-DIP-IC-Socket                |
+|Resistors	                |50	    |	https://www.amazon.in/100-carbon-film-resistor-resistance/dp/B01MZY32ZR?tag=googinhydr18418-21                                                                                                |
+|Capacitors	                |13	    |	 https://www.tanotis.com/products/multicomp-mcksk400m2r2f12s-electrolytic-capacitor-2-2-iuml-iquest-frac12-f-400-v-sk-series-iuml-iquest-frac12-20-radial-leaded-8-mm?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk-rZPPALcb-HndpQgEUwvUPqWARThcKBU_SBv6TkP5t1s_KsiZLb0xoCeCAQAvD_BwE                                                |
+|Transistors	                |123	    |	 https://www.banggood.com/10Pcs-TO-92-Triode-Transistor-BC547-BC557-NPN-PBP-Low-Power-Transistors-p-1305826.htmlgmcCountry=IN&currency=INR&createTmp=1&utm_source=googleshopping&utm_medium=cpc_elc&utm_content=frank&utm_campaign=pla-ele-in-pc-0428&gclid=CjwKCAjw5ZPcBRBkEiwA-avvk39amtWqxbYscT7TxZ04xvyDux9BHrgEnoFGojABNOcpmc_NDVUb3hoCN7wQAvD_BwE&cur_warehouse=CN                               |
+|Cables & Connectors	        | 60        |		 https://www.robotshop.com/en/cables-wires-connectors-en.html |
+|Diodes	                        |13	    |	 https://www.tanotis.com/products/diodes-inc-1n4001-t-standard-recovery-diode-50-v-1-a-single-1-v-30-a?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk_tvnKpzt1rwjJYGLzQiQ0OtvUYeDpV_qthM97_qPmQJPXeXkSeNIhoC2boQAvD_BwE                                                |
+|PCB	                        | 120	    |	https://robu.in/product/915-cm-universal-pcb-prototype-board-double-sided/?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk4qbfbJ7PQas862hPFDBilHzjFCfuzLwBFPQzgaA0-nGjYfi_lg8gBoCIkYQAvD_BwE              |
+|LED’s			        |           |                                                                         |                
+|Push Button	                |150        |		https://www.thingbits.net/products/on-off-power-button-pushbutton-toggle-switch?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk1vltW4w-47sHXYZVnz9MdC_r2pem6aPZwYG_oR7h29YwTtkLAfE6RoCAtsQAvD_BwE       |
+|Battery	                |           |                                                                         |		
 
 
 
