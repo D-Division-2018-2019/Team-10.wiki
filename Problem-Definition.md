@@ -12,16 +12,16 @@ Proffesor Raghu
 
 |Sl.No |              Questions                                                                                         |    
 |:----:|:---------------------------------------------------------------------------------------------------------------:                                                                                                                
-|1.    |       Should the robot be just a moving arm or be movable?                                                     |
-|2.    |       Should the robot be wired or wireless?                                                                   |
-|3.    |       what should be the dimensions of the robot?                                                              |
-|4.    |       What is the maximum weight that u expect the arm of the robot to lift?                                   |
-|5.    |       Should the robot be able to distinguish between the shapes of the objects to put them in respective bins?|
-|6.    |       What should be the weight of the robot?                                                                  |
-|7.    |       What should be the maximum cost of the robot?                                                            |
-|8.    |       In what range should be the robot be operable?                                                           |
-|9.    |       What types of shapes you want it pick?                                                                   |
-|10.   |       What do you prefer between the robot being good looking and it being rugged?                             |
+|1.    |Should the robot be just a moving arm or be movable?                                                     |
+|2.    |Should the robot be wired or wireless?                                                                   |
+|3.    |what should be the dimensions of the robot?                                                              |
+|4.    |What is the maximum weight that u expect the arm of the robot to lift?                                   |
+|5.    |Should the robot be able to distinguish between the shapes of the objects to put them in respective bins?|
+|6.    |What should be the weight of the robot?                                                                  |
+|7.    |What should be the maximum cost of the robot?                                                            |
+|8.    |In what range should be the robot be operable?                                                           |
+|9.    |What types of shapes you want it pick?                                                                   |
+|10.   |What do you prefer between the robot being good looking and it being rugged?                             |
 
 
 
