@@ -8,11 +8,11 @@ Robots are highly automated mechanical manipulators controlled by computers. A r
 A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its desired position.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.[1]
 
 ![](https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png)
-**FIG 1.Pick and place robot**[1.1]
+**FIG A.Pick and place robot**[1.1]
 
 
 ![](https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg)
-     **FIG 2.Robotic main arm [1.2]**
+     **FIG B.Robotic main arm [1.2]**
 
 ## 👍 _Benefits of Pick and Place_
 Accuracy
@@ -53,7 +53,6 @@ Reliability
 5.  https://www.youtube.com/watch?v=kLvlf9kiry4
 
     Make RC Robotic arm from cardboard and Dc Motor - Simple JCB Hydraulic (mini Excavator)
-
 
 
     
@@ -104,28 +103,28 @@ The pick and place robots which are built require lot of capital investment, whi
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
 
-**fig 1. Rover**
+**fig a. Rover**
 
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
-**fig 2. End Effector**
+**fig b. End Effector**
 
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
-**fig 3. Actuator**
+**fig c. Actuator**
 
 
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
-**fig 4. Sensor**
+**fig d. Sensor**
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
-**fig 5. Controller**
+**fig e. Controller**
 
                                      
 
@@ -185,18 +184,18 @@ An Electric DC motor is a machine which converts electric energy into mechanical
 
 A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc.Motor Driver ICs are primarily used in autonomous robotics only. Also most microprocessors operate at low voltages. 
 
-## **SERVO MOTOR**
+## **SERVO MOTOR**[10]
 
 ![](http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg)
 
-FIGURE[15]
+**fig 6. Servo motor**[10.1]
 
 Servo motors are motors combined with a sensor, so that the position/velocity/torque of the motor at a given instance can be measured and corrected using the fundamentals of control systems.
 Robots are designed in such a way that the are able to perform a wide variety of tasks. Move from one point to another at different speeds. Pick objects from any random point and place it at any other point. So, while doing this the speed and position of the must be precisely controlled. This can be achieved using servo motors.
 
 
 
-## VTG REGULATOR IC[10]
+## VTG REGULATOR IC
 
 ![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 **fig 6.Vtg Regulator IC**
@@ -204,7 +203,7 @@ Robots are designed in such a way that the are able to perform a wide variety of
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC).
 
 
-## IC SOCKET[11]
+## IC SOCKET
  
 ![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
 **fig 7.IC Socket**
@@ -219,19 +218,19 @@ An IC socket, or integrated circuit socket, is used in devices that contain an i
 •  SIP Sockets
 •  Test & Burn
 
-## **Bluetooth Device**
+## **Bluetooth Device**[14]
 
 ![](https://storage.googleapis.com/stateless-www-faranux-com/2016/12/other_1-5810-75078-1-zoom.jpg)
 
-FIGURE[15]
+**fig 8. Bluetooth device**[13.1]
 
 The Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation
 with complete 2.4GHz radio transceiver and base band.It uses CSR Blue core 04-External single chip Bluetooth system
 with CMOS technologyand with AFH (Adaptive Frequency Hopping Feature). It has a footprint as small
-as12.7mmx27mm.[12]
+as12.7mmx27mm.
 
 
-## **Arduino Programmer**[13]
+## **Arduino Programmer**[14]
 Arduino is an open-source computer hardware and software company, work and usercommunity that designs and
 manufactures kits for building digital devices and interactiveobjects that can sense and control the physical world.
 Arduino boards may be purchasedpreassembled, or as do-it-yourself kits; at the same time, the hardware design
@@ -242,21 +241,22 @@ development environment(IDE) based on the Processing work, which includes suppor
 languages.
 
 
-## **Blue control**
+## **Blue control**[14]
 
 ![](https://www.researchgate.net/profile/K_Nithiyananthan/publication/279941470/figure/fig3/AS:284571913474049@1444858639067/Bluetooth-Remote-Control-Interface-Blue-Control-V20.png)
 
-figure[14]
+**fig .9 blue control**[15.1]
 
 Blue Control is a universal Remote Control for Blue-Tooth enabled serial device ssuch as Blue Tooth modules
 connected to a micro-controller. For each button pressed the corresponding ASCII code for the label will be sent. For
 example pressing buttons A-H will send the characters "a" - "h". The up, down, left, right, and center buttons will send
 "U","D","L","R", and "C" characters. 
 
-## **STEPPER MOTOR**
+## **STEPPER MOTOR**[16]
 
 ![](https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
 
+**fig .10 Stepper motor**[16.1]
 Robotics is a field where stepper motors have great importance. As it requires very precise movements. It delivers precise control with smallest possible step angle. Model of permanent magnet stepper motor is stimulated using MATLAB Simulink simulation software. It consists of design of power supply circuit, microcontroller, buffer and a driver circuit. The drive system allows movement of the stepper motor to be controlled by selecting half or full step, forward or reverse movement and the  speed in RPM or the fixed number of steps that it should move.
 
 
@@ -332,31 +332,53 @@ Aruduino uno(Rs 520 snapdea)
 
 [4]<http://nevonprojects.com/remote-controlled-pick-and-place-robotic-vehicle/>
 
-[5]MICROCONTROLLER http://home.roboticlab.eu/en/microcontrollers
+[5] MICROCONTROLLER http://home.roboticlab.eu/en/microcontrollers
 
-[5.1]MICROCONTROLLER https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg  
+[5.1] MICROCONTROLLER https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg  
 
    
-[6]https://en.wikipedia.org/wiki/Chassis
+[6] ROBOTIC CHASSIS https://en.wikipedia.org/wiki/Chassis
 
-[6.1]https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg 
+[6.1] ROBOTIC CHASSIS https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg 
 
-[7]https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver
+[7] RF TX RX https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver
 
-[7.1]https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg
+[7.1] RF TX RX https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg
 
-[8]https://veerobot.com/store/MCH-CHS-RBCH-124
+[8] DC MOTOR https://veerobot.com/store/MCH-CHS-RBCH-124
 
-[8.1]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-
+[8.1]DC MOTOR https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-
 
-[9]https://2018.robotix.in/tutorial/auto/motor_driver/
+[9] MOTOR DRIVER https://2018.robotix.in/tutorial/auto/motor_driver/
 
-[10]https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
+[9.1]MOTOR DRIVER https://media.rs-online.com/t_large/F1891217-01.jpg
 
-[11]http://www.futureelectronics.com/en/interconnect-connectors/ic-sockets.aspx
+[10] SERVO MOTOR https://www.quora.com/Why-are-servo-motors-used-in-robots#
+
+[10.1] SERVO MOTOR http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg
 
 
+[11] VTG REGULATOR IC
 
+[11.1]VTG REGULATOR IC
+
+[12] IC SOCKET
+
+[12.1]IC SOCKET
+
+[13.1] BLUETOOTH CONTROL https://storage.googleapis.com/stateless-www-faranux-com/2016/12/other_1-5810-75078-1-zoom.jpg)
+
+[15.1] BLUE CONTROL (https://www.researchgate.net/profile/K_Nithiyananthan/publication/279941470/figure/fig3/AS:284571913474049@1444858639067/Bluetooth-Remote-Control-Interface-Blue-Control-V20.png)
+
+[16]Stepper motor write ups https://ieeexplore.ieee.org/document/6230890/
+
+
+[16.1]Stepper motor image https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg
+
+
+## 👍  JOURNAL REFERENCES
+
+[14]
 
 
 
