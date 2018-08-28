@@ -211,7 +211,7 @@ with CMOS technologyand with AFH (Adaptive Frequency Hopping Feature). It has a 
 as12.7mmx27mm.[12]
 
 
-## **Arduino Programmer**
+## **Arduino Programmer**[13]
 Arduino is an open-source computer hardware and software company, work and usercommunity that designs and
 manufactures kits for building digital devices and interactiveobjects that can sense and control the physical world.
 Arduino boards may be purchasedpreassembled, or as do-it-yourself kits; at the same time, the hardware design
@@ -225,6 +225,8 @@ languages.
 ## **Blue control**
 
 ![](https://www.researchgate.net/profile/K_Nithiyananthan/publication/279941470/figure/fig3/AS:284571913474049@1444858639067/Bluetooth-Remote-Control-Interface-Blue-Control-V20.png)
+
+figure[14]
 
 Blue Control is a basic universal Remote Control for Blue-Tooth enabled serial devicessuch as Blue Tooth modules
 connected to a micro-controller. For each button pressed the corresponding ASCII code for the label will be sent. For
