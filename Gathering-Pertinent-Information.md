@@ -85,24 +85,24 @@ The pick and place robots which are built require lot of capital investment, whi
 
                                      
 ## **SUB-PARTS**
-      |  COMPONENTS                      | MECHANISM  |       LINKS   |
-      |:--------------------------------:|:----------:|:-------------:|
-      |AT89S52 (8051 Microcontroller)    |            |               |
-      |Robotic Chassis                   |            |               |
-      |RF Tx Rx                          |            |               |
-      |DC Motor                          |            |               |
-      |Motor Driver IC                   |            |               |
-      |Vtg Regulator IC                  |            |               |
-      |IC Socket                         |            |               |
-      |Resistors                         |            |               |
-      |Capacitors                        |            |               |
-      |Transistors                       |            |               |
-      |Cables & Connectors               |            |               |
-      |Diodes                            |            |               |
-      |PCB                               |            |               |
-      |LED’s                             |            |               |
-      |Push Button                       |            |               |
-      |Battery                           |            |               |
+|  COMPONENTS                      | MECHANISM  |       LINKS   |
+|:--------------------------------:|:----------:|:-------------:|
+|AT89S52 (8051 Microcontroller)    |            |               |
+|Robotic Chassis                   |            |               |
+|RF Tx Rx                          |            |               |
+|DC Motor                          |            |               |
+|Motor Driver IC                   |            |               |
+|Vtg Regulator IC                  |            |               |
+|IC Socket                         |            |               |
+|Resistors                         |            |               |
+|Capacitors                        |            |               |
+|Transistors                       |            |               |
+|Cables & Connectors               |            |               |
+|Diodes                            |            |               |
+|PCB                               |            |               |
+|LED’s                             |            |               |
+|Push Button                       |            |               |
+|Battery                           |            |               |
 
 
 ### Sub components
