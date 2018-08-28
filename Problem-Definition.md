@@ -57,7 +57,12 @@ Proffesor Raghu
 |wireless	   |     1	|        0	 |       1	  |    x      |        1     |   3    |
 |appearance	   |     0	|        0	 |       1	  |    0      |        x     |  1     |
 
-
+## **LIST OF OBJECTIVES BASED ON PRIORITY**
+* LOCOMOTIVE
+* WIRELESS
+* RUGGED
+* APPEARANCE
+* USER FRIENDLY
 
    ## VERSION 1 Problem Definition(including objectives)
    
