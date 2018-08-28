@@ -253,6 +253,13 @@ connected to a micro-controller. For each button pressed the corresponding ASCII
 example pressing buttons A-H will send the characters "a" - "h". The up, down, left, right, and center buttons will send
 "U","D","L","R", and "C" characters. 
 
+## **STEPPER MOTOR**
+
+![](https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
+
+Robotics is a field where stepper motors have great importance. As it requires very precise movements. It delivers precise control with smallest possible step angle. Model of permanent magnet stepper motor is stimulated using MATLAB Simulink simulation software. It consists of design of power supply circuit, microcontroller, buffer and a driver circuit. The drive system allows movement of the stepper motor to be controlled by selecting half or full step, forward or reverse movement and the  speed in RPM or the fixed number of steps that it should move.
+
+
 
 
 ## _**SOFTWARE SPECIFICATIONS**_
