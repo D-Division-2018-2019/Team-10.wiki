@@ -37,7 +37,7 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 9.  https://www.youtube.com/watch?v=gPu47Z3j4UM
 10. https://www.youtube.com/watch?v=QmWdp_pqCaE  
 11. https://www.youtube.com/watch?v=2ZzmK_egDuU  
-12  https://www.youtube.com/watch?v=hLB2WuPMel0  
+12. https://www.youtube.com/watch?v=hLB2WuPMel0  
 13. https://www.youtube.com/watch?v=YaVlJA9d9tc
 14. https://www.youtube.com/watch?v=_Cxmj_lWAt4 
 15. https://www.youtube.com/watch?v=EuunISoaizk
@@ -57,24 +57,24 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 ## **Images of Some Important Components_** 
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
-
 **fig 1] Rover**
 
-![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
+![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 **fig 2] End Effector**
 
-![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
+![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 **fig 3] Actuator**
 
-![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
+![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 **fig 4] Sensor**
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
+![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 **fig 5] Controller**
+
                                      
 ## **SUB-PARTS**
       |  COMPONENTS                      | MECHANISM  |       LINKS   |
@@ -100,31 +100,30 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 ### Sub components
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg)
-
 **fig 1] AT89S52 (8051 Microcontroller)**
 
-![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 
+![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 **fig 2] Robotic Chassis**
 
-![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
 
+![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
 **fig 3]RF Tx Rx**
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
 **fig 4]DC Motor**
 
-![](https://media.rs-online.com/t_large/F1891217-01.jpg)
 
+![](https://media.rs-online.com/t_large/F1891217-01.jpg)
 **fig 5]Motor Driver IC**
 
-![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 
+![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 **fig 6]Vtg Regulator IC**
 
-![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
 
+![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
 **fig 7]IC Socket**
 
 
