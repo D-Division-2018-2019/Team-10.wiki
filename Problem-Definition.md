@@ -37,21 +37,15 @@ Proffesor Raghu
 
 
 
-# **O**
+# **CLIENT'S OBJECTIVES**
 
-1)Wireless
-
-
-2)Rugged
-
-
-3)Locomotive
-
-
-4)Aestheticaly pleasing
-
-
-5)User friendly
+|Sl.N0 |                 Objectives                                        |
+|:-----|:-----------------------------------------------------------------:|
+|1)    |The robot should be wireless and should be operated using mobile   |
+|2)    |The robot should be tough and rugged in nautre                     |
+|3)    |The entire body of the robot be movable                            |
+|4)    |The robot should be aesthetically pleasing                         |
+|5)    |The robot should be easily operatable                              |
 
 #  Priority comparition chart(PCC)
 
