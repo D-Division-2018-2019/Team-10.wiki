@@ -6,7 +6,7 @@
 
 ## _**Client**_
 
-Proffesor Raghu
+Professor Raghu
 
 ## _**Users**_
 
