@@ -156,6 +156,19 @@ Now that we have got a brief idea of the pick and place robot, the basic questio
 A simple pick and place robot can be controlled by controlling the movement of its end effector. The motion can be using hydraulic motion, i.e. using hydraulic fluid under pressure to the drive the robot, or using pneumatic motion, i.e. using pressurized air to cause mechanical motion. However the most effective way is using motors to provide the required motion. The motors have to be controlled in order to provide required motion to the robot and the end effector.
 
 
+## Cost estimation
+Chassis with 4 tyres(Rs 150)
+
+
+Pick and place setup (Rs 450)
+
+
+H-brigde or motor drive(Rs 120)
+
+
+Aruduino uno(Rs 520 snapdea)
+
+
 
 ## 👍 👍 References
 [1]http://www.tal.co.in/applications-pick-and-place/   
