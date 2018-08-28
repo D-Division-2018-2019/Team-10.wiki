@@ -64,7 +64,7 @@ Proffesor Raghu
 * APPEARANCE
 * USER FRIENDLY
 
-   ## VERSION 1 Problem Definition(including objectives)
+## VERSION 1 Problem Definition(including objectives)
    
 
 Design a locomotive pick and place robot for a cargo warehouse facility wich should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.
