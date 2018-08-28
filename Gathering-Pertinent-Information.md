@@ -128,11 +128,13 @@ The pick and place robots which are built require lot of capital investment, whi
 
 ### Sub components
 
+## MICROCONTROLLER(8091)[5]
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg)
 **fig 1. AT89S52 (8051 Microcontroller)**
 
 
-## MICROCONTROLLER(8091)[5]
+
 Low power, high performance CMOS 8-bit microcontroller with 8KB of ISP flash memory. the devise uses micro chip high density, non-volatile memory technology and is compatible with the industry standard 80C51 instructions set and pin out. On-chip flash allows the program memory to be reprogrammed in system or by a conventional non-volatile memory programmer. This power mircocontroller is suitable for many embedded control applications.
 
 Programme memory type - flash 
@@ -148,39 +150,50 @@ operating voltage range - 4 to 5.5
 pin count - 44
 
 
+## ROBOTIC CHASSIS[6]
 
 ![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 
 **fig 2. Robotic Chassis**[6]
-## ROBOTIC CHASSIS[6]
+
 The main body of the chassis is made of two layer Laser-Cut Clear-Acrylic sheet and can hold two gear motors on either sides. The chassis has enough holes and openings for mounting battery holder, Motor Drivers, and also an arduino board. The design is such that the wires can be neatly hidden under the modules and top deck. This kit can be used to build a robot for distance sensing, Obstacle Avoidance, Line follower, Flame Detector, Speed Tester, Wireless remote controlled Car, and any other creative works you can think of.
 
 
+## RF TX RX[7]
 
 
 ![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
 **fig 3.RF Tx Rx**
-## RF TX RX[7]
+
 The RF module, as the name suggests, operates at Radio Frequency. The corresponding frequency range varies between 30 kHz & 300 GHz. In this RF system, the digital data is represented as variations in the amplitude of carrier wave. This kind of modulation is known as Amplitude Shift Keying (ASK).This RF module comprises of an RF Transmitter and an RF Receiver. The transmitter/receiver (Tx/Rx) pair operates at a frequency of 434 MHz.
+
+## DC MOTOR[8]
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
 **fig 4.DC Motor**
-## DC MOTOR[8]
+
 An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.There is no basic difference in the construction of a DC generator and a DC motor. In fact, the same d.c. machine can be used interchangeably as a generator or as a motor.D.C. motors are as popular as 3-phase induction motors.
+
+## MOTOR DRIVER IC[9]
   
 ![](https://media.rs-online.com/t_large/F1891217-01.jpg)
 **fig 5.Motor Driver IC**
-## MOTOR DRIVER IC[9]
+
 A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc.Motor Driver ICs are primarily used in autonomous robotics only. Also most microprocessors operate at low voltages. 
+
+## VTG REGULATOR IC[10]
 
 ![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 **fig 6.Vtg Regulator IC**
-## VTG REGULATOR IC[10]
+
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC).
+
+
+## IC SOCKET[11]
  
 ![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
 **fig 7.IC Socket**
-## IC SOCKET[11]
+
 An IC socket, or integrated circuit socket, is used in devices that contain an integrated circuit. An IC socket is used as a placeholder for IC chips and is used in order to allow safe removal and insertion of IC chips because IC chips may become damaged from heat due to soldering.We carry the following categories of IC sockets:
 •  Adaptors
 •  BGA
@@ -190,6 +203,34 @@ An IC socket, or integrated circuit socket, is used in devices that contain an i
 •  PLCC
 •  SIP Sockets
 •  Test & Burn
+
+## **Bluetooth Device**
+The Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation
+with complete 2.4GHz radio transceiver and base band.It uses CSR Blue core 04-External single chip Bluetooth system
+with CMOS technologyand with AFH (Adaptive Frequency Hopping Feature). It has a footprint as small
+as12.7mmx27mm.[12]
+
+
+## **Arduino Programmer**
+Arduino is an open-source computer hardware and software company, work and usercommunity that designs and
+manufactures kits for building digital devices and interactiveobjects that can sense and control the physical world.
+Arduino boards may be purchasedpreassembled, or as do-it-yourself kits; at the same time, the hardware design
+informationis available for those who would like to assemble an Arduino from scratch.These systems providesets of digital and analog I/O pins that can be interfaced to various extension boardsand other
+circuits. The boards feature serial communications interfaces, including USBon some models, for loading programs
+from personal computers. For programming themicrocontrollers, the Arduino platform provides an integrated
+development environment(IDE) based on the Processing work, which includes support for C and C++ programming
+languages.
+
+
+## **Blue control**
+
+![](https://www.researchgate.net/profile/K_Nithiyananthan/publication/279941470/figure/fig3/AS:284571913474049@1444858639067/Bluetooth-Remote-Control-Interface-Blue-Control-V20.png)
+
+Blue Control is a basic universal Remote Control for Blue-Tooth enabled serial devicessuch as Blue Tooth modules
+connected to a micro-controller. For each button pressed the corresponding ASCII code for the label will be sent. For
+example pressing buttons A-Hwill send the characters "a" - "h". The up, down, left, right, and center buttons will send
+"U","D","L","R", and "C" characters. 
+
 
 
 ## _**SOFTWARE SPECIFICATIONS**_
