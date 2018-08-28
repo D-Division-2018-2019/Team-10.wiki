@@ -88,7 +88,7 @@ Reliability
 The pick and place robots which are built require lot of capital investment, which ultimately becomes unaffordable for industrialists to purchase such robots. These robots are excellent in performing difficult tasks in shorter span of time but the one operating these robots should perceive lot of training and expertise for proper handling. The robots lack object sensation program which makes it more reliable on the operator. Robots are built using metals which make them huge and heavy hence their portability becomes an issue and turn them undesirable.
 
 
-## 👍 **COMPONENTS AND THEIR MECHANISM**[3]
+## 👍 **TABLE 1 ** **COMPONENTS AND THEIR MECHANISM**[3]
 
 
 |COMPONENTS    |    WORKING        |                                        LINKS                          |
@@ -103,28 +103,27 @@ The pick and place robots which are built require lot of capital investment, whi
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
 
-**fig a. Rover**
+**fig a. Rover**[a]
 
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
-**fig b. End Effector**
+**fig b. End Effector**[b]
 
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
-**fig c. Actuator**
-
+**fig c. Actuator**[c]
 
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
-**fig d. Sensor**
+**fig d. Sensor**[d]
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
-**fig e. Controller**
+**fig e. Controller**[e]
 
                                      
 
@@ -317,6 +316,23 @@ Aruduino uno(Rs 520 snapdea)
 
 
 ## 👍 👍 References
+
+[A] INTRO FIG https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png)
+
+[B] INTRO FIG https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg)
+
+[a] ROVER https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
+
+[b] END EFFECTOR https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
+
+
+[c] ACTUATOR https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
+
+
+[d] SENSOR http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
+
+[e] CONTROLLER https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
+
 [1]http://www.tal.co.in/applications-pick-and-place/   
 
 
