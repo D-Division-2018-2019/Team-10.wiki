@@ -287,7 +287,9 @@ signal is given from an android device, which is interfaced with the microcontro
 2 set of arrangements where one set has input 1, input 2, output 1 and output 2 and other set has input 3, input 4, output
 3 and output 4, according to block diagram if pin no 2 and 7 are high then pin no 3 and 6 are also high.
 
-https://drive.google.com/open?id=15LGiyWCgxHso-wVkWu9o4iqNerwypjpD
+https://drive.google.com/open?id=15LGiyWCgxHso-wVkWu9o4iqNerwypjpD             circuit
+
+https://drive.google.com/open?id=1fyBbqJ-Ir7PwabVQ1gsygJqvHvOogNtO             flow chart
 
 
 ![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/5684bc8b6d17ee25b84b7fdb0ac7c792f690251c/4-Figure3-1.png)
