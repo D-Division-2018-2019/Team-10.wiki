@@ -7,6 +7,9 @@ Robots are highly automated mechanical manipulators controlled by computers. A r
 
 A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its desired position.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.[1]
 
+![](https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png)
+
+
 ## 👍 _Benefits of Pick and Place_
 Accuracy
 
@@ -97,25 +100,6 @@ The pick and place robots which are built require lot of capital investment, whi
 **fig 5] Controller**
 
                                      
-## **SUB-PARTS**
-|  COMPONENTS                      | MECHANISM  |       LINKS                                   |
-|:--------------------------------:|:----------:|:---------------------------------------------:|
-|AT89S52 (8051 Microcontroller)    | programmer | http://home.roboticlab.eu/en/microcontrollers |
-|Robotic Chassis                   |            |                                               |
-|RF Tx Rx                          |            |                                               |
-|DC Motor                          |            |                                               |
-|Motor Driver IC                   |            |                                               |
-|Vtg Regulator IC                  |            |                                               |
-|IC Socket                         |            |                                               |
-|Resistors                         |            |                                               |
-|Capacitors                        |            |                                               |
-|Transistors                       |            |                                               |
-|Cables & Connectors               |            |                                               |
-|Diodes                            |            |                                               |
-|PCB                               |            |                                               |
-|LED’s                             |            |                                               |
-|Push Button                       |            |                                               |
-|Battery                           |            |                                               |
 
 
 ### Sub components
@@ -165,9 +149,7 @@ The pick and place robots which are built require lot of capital investment, whi
 
 https://www.youtube.com/watch?v=2S8wkdNNmg8
 
-## IMAGE  
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZFrFHzA6KdWQ4-nthXTsQdjyywbZVmTlfKSgak6iDsyS9DL63g)
 
 ## AN OVERVIEW ON THE PROJECT
 
