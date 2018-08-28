@@ -253,6 +253,9 @@ example pressing buttons A-H will send the characters "a" - "h". The up, down, l
 
 # 👍  DIRECT SOLUTION FOR OUR NEED STATEMENT
 
+Here we are designing a wireless controlled pick and place robot using android application. The robot is controlled by an android application called as blue control.   The micro controller used is an Atmega328 and Arduino software is used to program it. Number of joints on the arm determines the type of object it can handle. The main objective of  the arm is to handle object smoothly without causing any harm to them. So here the robot contains microcontroller based electrical pressure sensor which has high sensitivity. The maximum weight carried by the arm depends upon the capacity of the DC motors used.
+
+
 ## LINK : 
 
 https://www.youtube.com/watch?v=2S8wkdNNmg8
