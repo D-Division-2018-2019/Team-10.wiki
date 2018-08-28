@@ -86,6 +86,35 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
       |Battery                           |            |               |
 
 
+### Sub components
+
+ **fig 1] AT89S52 (8051 Microcontroller)**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg)
+
+**fig 2] Robotic Chassis**
+
+![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
+
+**fig 3]RF Tx Rx**
+
+![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
+
+**fig 4]DC Motor**
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
+
+**fig 5]Motor Driver IC**
+
+![](https://media.rs-online.com/t_large/F1891217-01.jpg)
+
+**fig 6]Vtg Regulator IC**
+
+![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
+
+**fig 7]IC Socket**
+
+![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
 
 
 ## _**SOFTWARE SPECIFICATIONS**_
