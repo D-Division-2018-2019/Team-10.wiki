@@ -28,56 +28,55 @@ Reliability
 
 ## 👍 _Knowledge hub_
    
-  1) https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE 
+1.   https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE 
  
    How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 
-
-  2) https://www.youtube.com/watch?v=lu735ECpGXc
+2.   https://www.youtube.com/watch?v=lu735ECpGXc
 
 
     Pick and place robotic arm
 
 
-  3)  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+3.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 
     bluetooth controlled pick and place robot
      
    
-5.  https://www.youtube.com/watch?v=5DF0G3qc4DY
+4.  https://www.youtube.com/watch?v=5DF0G3qc4DY
 
     how to make robotic arm at home pick and place
 
     
-6.  https://www.youtube.com/watch?v=kLvlf9kiry4
+5.  https://www.youtube.com/watch?v=kLvlf9kiry4
 
     Make RC Robotic arm from cardboard and Dc Motor - Simple JCB Hydraulic (mini Excavator)
 
 
 
     
-7.  https://www.youtube.com/watch?v=MPqUGUGXCVo 
+6.  https://www.youtube.com/watch?v=MPqUGUGXCVo 
 
     Robotic Arm DIY Kit
 
    
-8.  https://www.youtube.com/watch?v=EuunISoaizk
+7.  https://www.youtube.com/watch?v=EuunISoaizk
 
     PIC -- BASED COLOR AND SHAPE RECOGNITION: USING 3-LINK ROBOTIC ARM MANIPULATOR IN SEGREGATION
 
 
-9.  https://www.youtube.com/watch?v=gPu47Z3j4UM
+8.  https://www.youtube.com/watch?v=gPu47Z3j4UM
 
     Arduino Project - Robot Arm Control with a Potentiometer | Mert Arduino and tech
 
     
-10. https://www.youtube.com/watch?v=QmWdp_pqCaE 
+9. https://www.youtube.com/watch?v=QmWdp_pqCaE 
 
     Pick and Place Robotic Arm
 
      
 
- http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
+10. http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
 Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 
 
@@ -101,28 +100,28 @@ The pick and place robots which are built require lot of capital investment, whi
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
 
-**fig 1] Rover**
+**fig 1. Rover**
 
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
-**fig 2] End Effector**
+**fig 2. End Effector**
 
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
-**fig 3] Actuator**
+**fig 3. Actuator**
 
 
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
-**fig 4] Sensor**
+**fig 4. Sensor**
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
-**fig 5] Controller**
+**fig 5. Controller**
 
                                      
 
@@ -176,7 +175,7 @@ A motor driver IC is an integrated circuit chip which is usually used to control
 
 ![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 **fig 6.Vtg Regulator IC**
-##VTG REGULATOR IC[10]
+## VTG REGULATOR IC[10]
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC).
  
 ![](https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg)
