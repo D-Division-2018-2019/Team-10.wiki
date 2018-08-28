@@ -303,8 +303,10 @@ And D=down number upon MC developing appropriate rotation of the motor.
 
 ![](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
 
-## LINK : 
 
+##** SOLUTION 3 **
+
+REFERRED LINK
 https://www.youtube.com/watch?v=2S8wkdNNmg8
 
 
