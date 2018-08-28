@@ -133,9 +133,28 @@ The pick and place robots which are built require lot of capital investment, whi
 **fig 1] AT89S52 (8051 Microcontroller)**
 
 
+## MICROCONTROLLER(8091)[5]
+Low power, high performance CMOS 8-bit microcontroller with 8KB of ISP flash memory. the devise uses micro chip high density, non-volatile memory technology and is compatible with the industry standard 80C51 instructions set and pin out. On-chip flash allows the program memory to be reprogrammed in system or by a conventional non-volatile memory programmer. This power mircocontroller is suitable for many embedded control applications.
+
+Programme memory type - flash 
+
+program memory size(KB) - 8
+
+CPU speed (MIPS/DMIPS) - 4
+
+digital communication peripherals - 1-UART 
+
+operating voltage range - 4 to 5.5
+
+pin count - 44
+
+
+
 ![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 
 **fig 2] Robotic Chassis**
+
+
 
 
 ![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
@@ -225,6 +244,7 @@ Aruduino uno(Rs 520 snapdea)
 
 [4]<http://nevonprojects.com/remote-controlled-pick-and-place-robotic-vehicle/>
 
+[5] microcontroller https://www.microchip.com/wwwproducts/en/at89s52
    
 
 
