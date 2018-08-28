@@ -273,9 +273,32 @@ Robotics is a field where stepper motors have great importance. As it requires v
 
 
 # 👍  DIRECT SOLUTION FOR OUR NEED STATEMENT
-
+### **SOLUTION 1**
 Here we are designing a wireless controlled pick and place robot using android application. The robot is controlled by an android application called as blue control.   The micro controller used is an Atmega328 and Arduino software is used to program it. Number of joints on the arm determines the type of object it can handle. The main objective of  the arm is to handle object smoothly without causing any harm to them. So here the robot contains microcontroller based electrical pressure sensor which has high sensitivity. The maximum weight carried by the arm depends upon the capacity of the DC motors used.
 
+### **SOLUTION 2**
+
+The block diagram  consists of an Atmega328Micro controller IC,
+Bluetooth module, four DC Motors with driver IC and power supply. The pick and place robotic arm consists of a robotic arm placed on a moving vehicle. smooth or rough. It uses two motors for the operation and a belt type tyre is attached to the vehicle like in the tanks, for
+the smooth and reliable operation. The pick and place robot uses four motors for the operation of the system, two for the operation of moving vehicle and two for the pick and place operation. The pick and place arm consists of an arm assembly with a jaw, which is only able to move in up and down direction. There are two motors are for the arm assembly, one for the up and down motion and other for jaw opening and closing .The maximum upward and downward motion is limited by a mechanical push button type switches. It breaks the motor circuit when the arm is at its maximum
+position beyond which the motor does not rotates.
+For the controlling of motor, motor driver IC and Atmega328 micro controller is used. The input signal or controlling
+signal is given from an android device, which is interfaced with the microcontroller by a blue tooth module. L293D has
+2 set of arrangements where one set has input 1, input 2, output 1 and output 2 and other set has input 3, input 4, output
+3 and output 4, according to block diagram if pin no 2 and 7 are high then pin no 3 and 6 are also high.
+
+![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/5684bc8b6d17ee25b84b7fdb0ac7c792f690251c/3-Figure2-1.png )
+
+![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/5684bc8b6d17ee25b84b7fdb0ac7c792f690251c/4-Figure3-1.png)
+
+The program is so written i.e., while executed it sends commands to the motor driver IC as per its requirement for
+running the motor for the movement of the robot . The android phone screen
+is used for sending commands for left, right, forward and backward and centre is for stop through its inbuilt Bluetooth system.
+12V battery powers the circuit in series with a diode D2 that nearly provides 5 through regulator IC LM 7805 for the microcontroller which has standard connections like crystal ,reset arrangement indication LED etc. A blue tooth device being powered from a reversed biased Zener diode D1, is interfaced to the microcontroller that after being paired  With any smart phone communicates with this Bluetooth device for taking appropriate action as per the touch operation made on the smart phone.
+The work uses another motor driver IC working on similar technology for the arm up and down / open and close duly interfaced to the microcontroller with duly pulled up resistors .The program is so written that for touch screen operation from the smart phone results in command being sent through the Bluetooth module, on A=open, B=close, C=up
+And D=down number upon MC developing appropriate rotation of the motor.
+
+![](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
 
 ## LINK : 
 
