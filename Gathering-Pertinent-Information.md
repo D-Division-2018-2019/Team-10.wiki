@@ -205,6 +205,11 @@ An IC socket, or integrated circuit socket, is used in devices that contain an i
 •  Test & Burn
 
 ## **Bluetooth Device**
+
+![](https://storage.googleapis.com/stateless-www-faranux-com/2016/12/other_1-5810-75078-1-zoom.jpg)
+
+FIGURE[15]
+
 The Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation
 with complete 2.4GHz radio transceiver and base band.It uses CSR Blue core 04-External single chip Bluetooth system
 with CMOS technologyand with AFH (Adaptive Frequency Hopping Feature). It has a footprint as small
@@ -228,9 +233,9 @@ languages.
 
 figure[14]
 
-Blue Control is a basic universal Remote Control for Blue-Tooth enabled serial devicessuch as Blue Tooth modules
+Blue Control is a universal Remote Control for Blue-Tooth enabled serial device ssuch as Blue Tooth modules
 connected to a micro-controller. For each button pressed the corresponding ASCII code for the label will be sent. For
-example pressing buttons A-Hwill send the characters "a" - "h". The up, down, left, right, and center buttons will send
+example pressing buttons A-H will send the characters "a" - "h". The up, down, left, right, and center buttons will send
 "U","D","L","R", and "C" characters. 
 
 
