@@ -87,7 +87,7 @@ The pick and place robots which are built require lot of capital investment, whi
 ## **SUB-PARTS**
 |  COMPONENTS                      | MECHANISM  |       LINKS                                   |
 |:--------------------------------:|:----------:|:---------------------------------------------:|
-|AT89S52 (8051 Microcontroller)    | programm   | http://home.roboticlab.eu/en/microcontrollers |
+|AT89S52 (8051 Microcontroller)    | programmer | http://home.roboticlab.eu/en/microcontrollers |
 |Robotic Chassis                   |            |                                               |
 |RF Tx Rx                          |            |                                               |
 |DC Motor                          |            |                                               |
