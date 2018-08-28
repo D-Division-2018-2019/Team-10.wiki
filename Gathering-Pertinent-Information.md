@@ -8,7 +8,11 @@ Robots are highly automated mechanical manipulators controlled by computers. A r
 A pick and place robot is one such example whose main function is to pick objects from a particular place and put it to its desired position.These may be used to automate repetitive tasks that can be performed more cheaply by a robot than by the employment of a human (e.g. carrying heavy weight boxes from the conveyors thousands in number).It speeds up the process of picking parts up and placing them in new locations, while also increasing production rates.The consistency, quality and repeatability of a pick and place robot system is unmatched. These systems are also versatile and can be reprogrammed and tooled to provide multiple applications for consumers.An increase in output with a pick and place robot system offer long-term savings to companies.[1]
 
 ![](https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png)
+**FIG 1.**[1.1]
 
+
+![](https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg)
+**FIG 2[1.2]**
 
 ## 👍 _Benefits of Pick and Place_
 Accuracy
@@ -186,6 +190,10 @@ Aruduino uno(Rs 520 snapdea)
 ## 👍 👍 References
 [1]http://www.tal.co.in/applications-pick-and-place/   
 
+
+[1.1] INTRODUCTION FIGURE 1 https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png
+
+[1.2] INTRODUCTION FIGURE 2 https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg
 
 [2]https://en.wikipedia.org/wiki/ActivMedia_Robotics#/media/File:ActivMedia_Pioneer_3
 
