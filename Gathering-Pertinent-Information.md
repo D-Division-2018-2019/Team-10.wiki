@@ -181,6 +181,17 @@ An Electric DC motor is a machine which converts electric energy into mechanical
 
 A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc.Motor Driver ICs are primarily used in autonomous robotics only. Also most microprocessors operate at low voltages. 
 
+## **SERVO MOTOR**
+
+![](http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg)
+
+FIGURE[15]
+
+Servo motors are motors combined with a sensor, so that the position/velocity/torque of the motor at a given instance can be measured and corrected using the fundamentals of control systems.
+Robots are designed in such a way that the are able to perform a wide variety of tasks. Move from one point to another at different speeds. Pick objects from any random point and place it at any other point. So, while doing this the speed and position of the must be precisely controlled. This can be achieved using servo motors.
+
+
+
 ## VTG REGULATOR IC[10]
 
 ![](https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
