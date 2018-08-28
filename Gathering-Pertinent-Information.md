@@ -20,27 +20,29 @@ Reliability
 
 
 
-## _Basic drawbacks based on existing solutions_
-The pick and place robots which are built require lot of capital investment, which ultimately becomes unaffordable for industrialists to purchase such robots. These robots are excellent in performing difficult tasks in shorter span of time but the one operating these robots should perceive lot of training and expertise for proper handling. The robots lack object sensation program which makes it more reliable on the operator. Robots are built using metals which make them huge and heavy hence their portability becomes an issue and turn them undesirable.
 
 ## 👍 _Knowledge hub_
 1.  http://nevonprojects.com/remote-controlled-pick-place-robotic-vehicle/
 Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 2.  https://www.youtube.com/watch?time_continue=337&v=D_x6r8lFoCE
 How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
-3.  http://www.owirobots.com/store/catalog/parts-and-accessories-10-1.html
-4.  https://www.youtube.com/watch?v=lu735ECpGXc
-5.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
-6.  https://www.youtube.com/watch?v=5DF0G3qc4DY
-7.  https://www.youtube.com/watch?v=kLvlf9kiry4
-8.  https://www.youtube.com/watch?v=MPqUGUGXCVo  
+3.  https://www.youtube.com/watch?v=lu735ECpGXc
+4.  https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+5.  https://www.youtube.com/watch?v=5DF0G3qc4DY
+6.  https://www.youtube.com/watch?v=kLvlf9kiry4
+7.  https://www.youtube.com/watch?v=MPqUGUGXCVo 
+8.  https://www.youtube.com/watch?v=EuunISoaizk 
 9.  https://www.youtube.com/watch?v=gPu47Z3j4UM
 10. https://www.youtube.com/watch?v=QmWdp_pqCaE  
 11. https://www.youtube.com/watch?v=2ZzmK_egDuU  
 12. https://www.youtube.com/watch?v=hLB2WuPMel0  
 13. https://www.youtube.com/watch?v=YaVlJA9d9tc
 14. https://www.youtube.com/watch?v=_Cxmj_lWAt4 
-15. https://www.youtube.com/watch?v=EuunISoaizk
+ 
+
+
+## _Basic drawbacks based on existing solutions_
+The pick and place robots which are built require lot of capital investment, which ultimately becomes unaffordable for industrialists to purchase such robots. These robots are excellent in performing difficult tasks in shorter span of time but the one operating these robots should perceive lot of training and expertise for proper handling. The robots lack object sensation program which makes it more reliable on the operator. Robots are built using metals which make them huge and heavy hence their portability becomes an issue and turn them undesirable.
 
 
 ## 👍 **COMPONENTS AND THEIR MECHANISM**[3]
@@ -57,22 +59,28 @@ How To Build A Simple Arduino Robotic Arm (Full DIY Tutorial - From Scratch)
 ## **Images of Some Important Components_** 
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
+
 **fig 1] Rover**
 
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
+
 **fig 2] End Effector**
 
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
+
 **fig 3] Actuator**
 
 
+
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
+
 **fig 4] Sensor**
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
+
 **fig 5] Controller**
 
                                      
