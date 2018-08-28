@@ -23,10 +23,21 @@ Proffesor Raghu
 |9.    |What types of shapes you want it pick?                                                                   |
 |10.   |What do you prefer between the robot being good looking and it being rugged?                             |
 
+## **INFORMATION FROM BRAIN STORMING**
+
+|Observation from brain storming                         |       requirements                                         |
+|:------------------------------------------------------:|:----------------------------------------------------------:|
+|Based on weights of the objects described by client     | Robot should be capable of lifting objects weighing in the range of 10 to 20 grams                                                                                               |
+|Based on client's affordability                         | The cost of the robot shouldn't exceed Rs 4000             |
+|Based on the shapes of objects described by the client  | The robot should be capable of distinguishing between  
+ spherical and cuboidal objects                                                                                       |
+|Based on  client's operating need                       | The range of operation should be atleast 2 meters          |
+|Based on client's expectation                           | The robot shouldn't weigh more than 2 kg                   |  
 
 
 
-# **Objectives based on literary survey and brainstorming session with the client**
+
+# **O**
 
 1)Wireless
 
