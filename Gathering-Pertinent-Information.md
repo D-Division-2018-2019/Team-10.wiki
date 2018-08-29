@@ -355,21 +355,6 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 ## 👍 👍 References
 
-[A] INTRO FIG https://www.tu-eshop.com/image/cache/catalog/Gadgets/Infrared%20Controlled%20Octamotion%20Pick-n-Place%20Robot%20Arm%20DIY%20Kit-500x500.png)
-
-[B] INTRO FIG https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg)
-
-[a] ROVER https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
-
-[b] END EFFECTOR https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
-
-
-[c] ACTUATOR https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
-
-
-[d] SENSOR http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
-
-[e] CONTROLLER https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
 [1]http://www.tal.co.in/applications-pick-and-place/   
 
@@ -425,6 +410,20 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 
 [16.1]Stepper motor image https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg
+
+
+
+[17] ROVER https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
+
+[18] END EFFECTOR https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
+
+
+[19] ACTUATOR https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
+
+
+[20] SENSOR http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
+
+[21] CONTROLLER https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
 
 ## 👍  JOURNAL REFERENCES
