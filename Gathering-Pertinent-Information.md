@@ -261,15 +261,13 @@ example pressing buttons A-H will send the characters "a" - "h". The up, down, l
 **fig .10 Stepper motor**[16.1]
 Robotics is a field where stepper motors have great importance. As it requires very precise movements. It delivers precise control with smallest possible step angle. Model of permanent magnet stepper motor is stimulated using MATLAB Simulink simulation software. It consists of design of power supply circuit, microcontroller, buffer and a driver circuit. The drive system allows movement of the stepper motor to be controlled by selecting half or full step, forward or reverse movement and the  speed in RPM or the fixed number of steps that it should move.
 
-Arduino Boards
+## **Arduino Boards**
 Arduino board was designed in the Ivrea Interaction Design Institute intended for students without a background in electronics and programming concept. This board started altering to adapt to new requirements and challenges, separating its present from simple 8-bit boards to products for IoT (Internet of Things) applications, 3D printing, wearable, and embedded surroundings. All boards are entirely open-source, allowing users to build them separately and finally adapt them to their exact needs. Over the years the Arduino boards has been used to build thousands of projects, from daily objects to compound scientific instruments. An international community of designers, artists, students, programmers, hobbyists and experts has gotten together around this open source stage, their donations have added up to an unbelievable amount of available knowledge that can be of immense help to beginners and specialists alike.
-What are Arduino Boards?
+
+## **What are Arduino Boards?**
 Arduino board is an open-source platform used to make electronics projects. It consists of both a microcontroller and a part of the software or Integrated Development Environment (IDE) that runs on your PC, used to write & upload computer code to the physical board.The platform of an Arduino has become very famous with designers or students just starting out with electronics, and for an excellent cause.
- Types Of Arduino 
 
-
-
-Why Arduino Boards are used?
+## **Why Arduino Boards are used?**
 Arduino board has been used for making different engineering projects and different applications. The Arduino software is very simple to use for beginners, yet flexible adequate for advanced users. It runs windows, Linux and Mac. Teachers and students in the schools utilize it to design low cost scientific instruments to verify the principles of physics and chemistry. There are numerous other microcontroller platforms obtainable for physical computing. 
 Arduino also makes simpler the working process of microcontroller, but it gives some advantages over other systems for teachers, students and beginners.
 •	Inexpensive
@@ -279,14 +277,15 @@ Arduino also makes simpler the working process of microcontroller, but it gives 
 •	Open source and extensible hardware
 
 
-The Arduino Shields
+## **The Arduino Shields**
 Additionally, Arduino shields are pre built circuit boards used to connect to a number of Arduino boards. These shields fit on the top of the Arduino compatible boards to provide an additional capabilities like connecting to the internet, motor controlling, providing wireless communication, LCD screen controlling, etc..The different types of an Arduino shields are
  Arduino Shields
 •	Wireless Shields
 •	The GSM Shield
 •	The Ethernet Shield
 •	The Proto Shields
-Arduino Shields
+
+## **Arduino Shields**
 Arduino and Arduino-compatible boards use printed circuit expansion boards called shields, which plug into the normally supplied Arduino pin headers.[49] Shields can provide motor controls for 3D printing and other applications, Global Positioning System (GPS), Ethernet, liquid crystal display (LCD), or breadboarding (prototyping).  
 	 
 Multiple shields can be stacked. In this example the top shield contains a solderless breadboard.
@@ -461,6 +460,11 @@ A simple pick and place robot can be controlled by controlling the movement of i
 [21] CONTROLLER https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
 [22]Solution https://www.youtube.com/watch?v=2S8wkdNNmg8
+
+[23]https://www.elprocus.com/different-types-of-arduino-boards/
+
+[24]https://en.wikipedia.org/wiki/Arduino
+
 
 
 ## 👍  JOURNAL REFERENCES
