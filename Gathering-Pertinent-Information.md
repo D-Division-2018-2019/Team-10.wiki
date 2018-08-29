@@ -107,32 +107,31 @@ The pick and place robots which are built require lot of capital investment, whi
 
 ![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/r/o/rover_5_robot_platform__rob-10336__01.jpg)
 
-**fig a. Rover**[a]
+**fig a. Rover**[17]
 
 
 ![](https://www.robomart.com/image/cache/catalog/RM0525/gripper-module-robotic-arm-and-gripper-rm0525-by-robomart-589-500x500.jpg)
 
-**fig b. End Effector**[b]
+**fig b. End Effector**[18]
 
 
 ![](https://www.rs-online.com/designspark/rel-assets/ds-assets/uploads/images/572750ce58e84a918f7642a60ab5c436ball_screw_actuator.jpg)
 
-**fig c. Actuator**[c]
+**fig c. Actuator**[19]
 
 
 ![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
-**fig d. Sensor**[d]
+**fig d. Sensor**[20]
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
 
-**fig e. Controller**[e]
+**fig e. Controller**[21]
 
                                      
 
-
-### Sub components
+# **Sub components**
 
 ## MICROCONTROLLER(8091)[5]
 
@@ -308,10 +307,7 @@ And D=down number upon MC developing appropriate rotation of the motor.
 ![](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
 
 
-##**SOLUTION 3**
-
-REFERRED LINK
-https://www.youtube.com/watch?v=2S8wkdNNmg8
+##**SOLUTION 3**[22]
 
 
 
@@ -424,6 +420,8 @@ A simple pick and place robot can be controlled by controlling the movement of i
 [20] SENSOR http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
 
 [21] CONTROLLER https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Teach_pendant.JPG/330px-Teach_pendant.JPG)
+
+[22]Solution https://www.youtube.com/watch?v=2S8wkdNNmg8
 
 
 ## 👍  JOURNAL REFERENCES
