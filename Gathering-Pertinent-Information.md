@@ -359,7 +359,7 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 [1.2] INTRODUCTION FIGURE 2 https://i.ytimg.com/vi/lu735ECpGXc/maxresdefault.jpg
 
-[2]https://en.wikipedia.org/wiki/ActivMedia_Robotics#/media/File:ActivMedia_Pioneer_3
+[2]Software https://en.wikipedia.org/wiki/ActivMedia_Robotics#/media/File:ActivMedia_Pioneer_3
 
 
 [3]https://www.elprocus.com/pick-n-place-robot/  
