@@ -1,14 +1,14 @@
 #                                                        PICK AND PLACE ROBOT
 
-## **_Designers_**
+## **Designers**
 
  Faizan ,Ashwin ,Rani , Nisarg , Sacheen
 
-## _**Client**_
+## **Client**
 
 MR.Raghuraj adi
 
-## _**Users**_
+## **Users**
  
   CARGO WAREHOUSE FACILITY
 
@@ -73,7 +73,7 @@ MR.Raghuraj adi
 Design a locomotive pick and place robot for a cargo warehouse facility wich should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.
 
 
-# _**CONSTRAINTS**_
+# **CONSTRAINTS**
 1)Height-15cm,Length-10cm,Width-10cm.
 
 
@@ -89,12 +89,12 @@ Design a locomotive pick and place robot for a cargo warehouse facility wich sho
 
 
 
-  ## _**VERSION 2 Problem definition(including objectives and constraints)**_
+  ## **VERSION 2 Problem definition(including objectives and constraints)**
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. 
 
 
-# _**FUNCTIONS**_
+# **FUNCTIONS**
 
 1)Pick up and place the object from conveyor to the bins and visa versa.
 
@@ -102,7 +102,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 3)Communication.
 
-## _**VERSION 3 Problem definition(including objectives constraints and functions)**_
+## **VERSION 3 Problem definition(including objectives constraints and functions)**
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively.The arm should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins.
 
