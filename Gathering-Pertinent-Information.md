@@ -412,8 +412,8 @@ A simple pick and place robot can be controlled by controlling the movement of i
 [10.1] SERVO MOTOR http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg
 
 
-
 [11.1]VTG REGULATOR IC https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
+
 
 [12.1]IC SOCKET https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg
 
