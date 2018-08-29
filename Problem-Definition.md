@@ -98,8 +98,9 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 1)Pick up and place the object from conveyor to the bins and visa versa.
 
-2)proper rotation and movement of arm.
+2)Proper rotation and movement of arm.
 
+3)Communication.
 
 ## _**VERSION 3 Problem definition(including objectives constraints and functions)**_
 
