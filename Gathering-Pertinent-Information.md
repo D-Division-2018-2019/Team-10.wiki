@@ -311,9 +311,6 @@ https://www.youtube.com/watch?v=2S8wkdNNmg8
 
 
 
-## AN OVERVIEW ON THE PROJECT
-
-
 A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot or a scara robot (fixed robots with 3 vertical axes rotary arms).
 
 A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
