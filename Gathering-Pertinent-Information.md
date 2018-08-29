@@ -411,13 +411,10 @@ A simple pick and place robot can be controlled by controlling the movement of i
 [10.1] SERVO MOTOR http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg
 
 
-[11] VTG REGULATOR IC
 
-[11.1]VTG REGULATOR IC
+[11.1]VTG REGULATOR IC https://www.robomart.com/image/cache/catalog/RM0052/l7806-dc-voltage-regulator-linear-voltage-regulator-rm0052-by-robomart-100-500x500.jpg)
 
-[12] IC SOCKET
-
-[12.1]IC SOCKET
+[12.1]IC SOCKET https://www.westfloridacomponents.com/mm5/graphics/F11/14-Pin-IC-Socket.jpg
 
 [13.1] BLUETOOTH CONTROL https://storage.googleapis.com/stateless-www-faranux-com/2016/12/other_1-5810-75078-1-zoom.jpg)
 
@@ -431,7 +428,11 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 ## 👍  JOURNAL REFERENCES
 
-[14]
-
+[14] JOURNAL MJ NK, N John, M Fayas, M Mohan, M Sajeev, S CN, print (2370-3765),online(2278-8875),Wireless Control of Pick and Place Robotic
+Arm Using an Android Application, International Journal of Advanced Research in Electrical,
+Electronics and Instrumentation Engineering
+(An ISO 3297: 2007 Certified Organization)
+Vol. 4, Issue 4, April 2014,2410-2416.
+ 
 
 
