@@ -6,7 +6,7 @@
 
 ## **Client**
 
-MR.Raghuraj adi
+Mr.Raghuraj adi
 
 ## **Users**
  
@@ -67,7 +67,7 @@ MR.Raghuraj adi
 * APPEARANCE
 * USER FRIENDLY
 
-## VERSION 1 Problem Definition(including objectives)
+## VERSION 1. Problem Definition(including objectives)
    
 
 Design a locomotive pick and place robot for a cargo warehouse facility wich should be wireless and rugged in nature.It should be aesthetically pleasing and user friendly.
@@ -89,7 +89,7 @@ Design a locomotive pick and place robot for a cargo warehouse facility wich sho
 
 
 
-  ## **VERSION 2 Problem definition(including objectives and constraints)**
+  ## **VERSION 2. Problem definition(including objectives and constraints)**
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. 
 
@@ -102,7 +102,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 3)Communication.
 
-## **VERSION 3 Problem definition(including objectives constraints and functions)**
+## **VERSION 3. Problem definition(including objectives constraints and functions)**
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively.The arm should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins.
 
