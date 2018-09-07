@@ -7,6 +7,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
  |  USER INSTRUCTIONS   |           ROBOT ACTIONS      |
  |:--------------------:|:----------------------------:|
+ | Gives the command    |     Recieve the command      |
  
      
         
