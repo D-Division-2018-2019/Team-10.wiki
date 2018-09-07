@@ -5,9 +5,11 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ##  👍 USE CASE DIAGRAM 
 
+
+
  |  USER INSTRUCTIONS   |           ROBOT ACTIONS      |
  |:--------------------:|:----------------------------:|
- | Gives the command    |     Recieve the command      |
+ |    |          |
 
 ## **Morphological Chart**
 
