@@ -96,7 +96,21 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 4) Ultrasonic sensing can be used as a mean for object shape sensing.
 
 
-![](https://user-images.githubusercontent.com/42509446/45242195-bf951c80-b30c-11e8-803b-733321c12046.jpg)		
+![](https://user-images.githubusercontent.com/42509446/45242195-bf951c80-b30c-11e8-803b-733321c12046.jpg)
+
+# 👍 CONCEPT DESIGN 3:-
+
+### Design consists of the following features:-
+1) A web crawler kind of mechanism is used here for movement.
+
+2) Normal grippers can be used to hold the objects.
+
+3) Movement of the bot can be operated by using joystick commands.
+
+4) I R sensors can be used for shape sensing.
+
+
+![](https://user-images.githubusercontent.com/42509446/45242460-b9537000-b30d-11e8-8cc6-a2e39d009b1e.jpg)		
  
      
         
