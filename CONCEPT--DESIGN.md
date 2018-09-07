@@ -8,6 +8,17 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
  |  USER INSTRUCTIONS   |           ROBOT ACTIONS      |
  |:--------------------:|:----------------------------:|
  | Gives the command    |     Recieve the command      |
+
+
+
+|Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          |
+|:---------------:|:-------:|:--------------:|:-------------:|:---------------:|
+|communication	  |bluetooth|	WiFi	     |wired          |	               |
+|sensing	  |IR	    |ultasonics	     |Light switch   |	               |
+|Base movement	  |wheels   |	Web crawler  |Wheel with belt|	roller         |
+|Pick and place	  |Gripper  |Magnetic picking|	Top hook     | Detachable claw |
+|Control movements|mobile   |Gesture control |	joystick     |Remote controller|
+				
  
      
         
