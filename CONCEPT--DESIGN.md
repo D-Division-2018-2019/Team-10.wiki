@@ -62,13 +62,13 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## 👍  **MORPHOLOGICAL CHART**
 
-|Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          | Mean5   |
-|:---------------:|:-------:|:--------------:|:-------------:|:---------------:|:-------:|
-|communication	  |bluetooth|	WiFi	     |wired          |	               |         |
-|sensing	  |IR	    |ultasonics	     |Light switch   |	               |         |
-|Base movement	  |wheels   |	Web crawler  |Wheel with belt|	roller         |         |
-|Pick and place	  |Gripper  |Magnetic picking|	Top hook     | Detachable claw |forklift |
-|Control movements|mobile   |Gesture control |	joystick     |Remote controller|         |
+|Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          |
+|:---------------:|:-------:|:--------------:|:-------------:|:---------------:|
+|communication	  |bluetooth|	WiFi	     |wired          |	               |         
+|sensing	  |IR	    |ultasonics	     |Light switch   |	               |      
+|Base movement	  |wheels   |	Web crawler  |Wheel with belt|	roller         | 
+|Pick and place	  |Gripper  |Magnetic picking|	Top hook     | Detachable claw |
+|Control movements|mobile   |Gesture control |	joystick     |Remote controller|         
 
 
 #  👍 CONCEPT DESIGN 1
@@ -113,7 +113,19 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 4) I R sensors can be used for shape sensing.
 
 
-![](https://user-images.githubusercontent.com/42509446/45242460-b9537000-b30d-11e8-8cc6-a2e39d009b1e.jpg)		
+![](https://user-images.githubusercontent.com/42509446/45242460-b9537000-b30d-11e8-8cc6-a2e39d009b1e.jpg)
+
+# 👍  CONCEPT DESIGN 4 :-
+
+### Design consists of the following features:-	
+
+1) 4 wheel mechanism is used for movement.
+
+2) End effector with grippers can be used to hold the objects.
+
+3) Arm positions can be controlled by WIFI module.
+
+4) Ultrasonic sensing can be used as a mean for object shape sensing.		
  
      
         
