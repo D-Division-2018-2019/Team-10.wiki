@@ -3,19 +3,57 @@
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of rs 4000 and must weigh at most 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. The arm should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins.
 
+## 
+
+
+
+## 👍  **FUNCTIONS TO BE PERFORMED:-**
+  
+1) Movement of chassis(Base).
+
+2) Pick and place object.
+
+3) Sensing shape by end effector.
+
+
 ##  👍 USE CASE DIAGRAM:-
 
 ![](https://user-images.githubusercontent.com/42509446/45235218-cebca000-b2f5-11e8-8bdb-f00b2f90a404.png) 
 
-## 👍 BLACK BOX REPRESENTATION:-
+
+
+
+## 👍 **INTERACTIONS:-**
+
+##  1) Movement of chassis:-
+
+   |  USER INSTRUCTIONS                       |           ROBOT ACTIONS      |
+   |:----------------------------------------:|:----------------------------:|
+   | Instruct the bot to move to the          | Receive the command          |
+   | specifed direction(left,right,front,back)| Accepts the command          | 
+   |                                          | Moves to the specified direction|
+
+## 2)Pick and place:-
+   |  User instructions           |  Robot actions          |
+   |:----------------------------:|:------------------------:|
+   |  Instruct to pick            |  Recieves the command   |
+   |                              |  Picks the object       |
+   |                              |  Senses the shape       |
+   |                              |  Conveyor stops         |
+   |  Instruct to move to the     |                         |
+   |  desired location            |   recieves the command  |
+   |                              |   Places the object     |
+
+
+
+## 👍 **BLACK BOX REPRESENTATION**:-
 
 ![](https://user-images.githubusercontent.com/42509446/45234936-e6475900-b2f4-11e8-8ee8-0284e4bd6453.png)
 
- |  USER INSTRUCTIONS   |           ROBOT ACTIONS      |
- |:--------------------:|:----------------------------:|
- |    |          |
 
-## **Morphological Chart**
+
+
+## **MORPHOLOGICAL CHART**
 
 |Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          |
 |:---------------:|:-------:|:--------------:|:-------------:|:---------------:|
