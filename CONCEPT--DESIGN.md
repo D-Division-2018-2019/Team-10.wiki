@@ -5,7 +5,9 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ##  👍 USE CASE DIAGRAM 
 
+## 👍 BLACK BOX REPRESENTATION:-
 
+![](https://user-images.githubusercontent.com/42509446/45234936-e6475900-b2f4-11e8-8ee8-0284e4bd6453.png)
 
  |  USER INSTRUCTIONS   |           ROBOT ACTIONS      |
  |:--------------------:|:----------------------------:|
