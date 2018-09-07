@@ -57,7 +57,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ![](https://user-images.githubusercontent.com/42507841/45241609-a8552f80-b30a-11e8-9ff3-11d2d5ca4580.png)
 
 
-## **MORPHOLOGICAL CHART**
+## 👍  **MORPHOLOGICAL CHART**
 
 |Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          |
 |:---------------:|:-------:|:--------------:|:-------------:|:---------------:|
@@ -66,6 +66,11 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 |Base movement	  |wheels   |	Web crawler  |Wheel with belt|	roller         |
 |Pick and place	  |Gripper  |Magnetic picking|	Top hook     | Detachable claw |
 |Control movements|mobile   |Gesture control |	joystick     |Remote controller|
+
+
+#  👍 CONCEPT DESIGN 1
+
+![](https://user-images.githubusercontent.com/42507841/45241674-ef432500-b30a-11e8-8d9e-2420ee6949ec.jpg)
 				
  
      
