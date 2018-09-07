@@ -9,7 +9,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
  |:--------------------:|:----------------------------:|
  | Gives the command    |     Recieve the command      |
 
-
+## **Morphological Chart**
 
 |Function	  |Mean 1   |	  Mean2      |	Mean 3       |	Mean4          |
 |:---------------:|:-------:|:--------------:|:-------------:|:---------------:|
