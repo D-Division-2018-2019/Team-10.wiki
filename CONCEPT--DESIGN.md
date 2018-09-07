@@ -27,20 +27,25 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ##  1) Movement of chassis:-
 
-   |  USER INSTRUCTIONS                       |           ROBOT ACTIONS                                 |
-   |:----------------------------------------:|:-------------------------------------------------------:|
-   | Instruct the bot to move to the          | Receive the command                                     |
-   | specifed direction(left,right,front,back)| Accepts the command and moves to the specified direction|
+| STEPS  |  USER INSTRUCTIONS                       |           ROBOT ACTIONS                                 |
+|:------:|:----------------------------------------:|:-------------------------------------------------------:|
+|    1   | Instruct the bot to move to the          |                                                         |
+|    2   |                                          | Receive the command                                     |
+|    3   | specifed direction(left,right,front,back)|                                                         |
+|    4   |                                          | Accepts the command and moves to the specified direction|
+
 
 ## 2)Pick and place:-
-   |  User instructions                                   |  Robot actions          |
-   |:----------------------------------------------------:|:-----------------------:|
-   |  Instruct to pick                                    |  Recieves the command   |
-   |                                                      |  Picks the object       |
-   |                                                      | conveyor stops          |
-   |                                                      |  senses the shape       |
-   |  Instruct to move to the desired location            |   recieves the command  |
-   |                                                      |   Places the object     |
+|  STEPS |  User instructions                                   |  Robot actions          |
+|:------:|:----------------------------------------------------:|:-----------------------:|
+|   1    |  Instruct to pick                                    |                         |
+|   2    |                                                      |  Recieves the command   |
+|   3    |                                                      |  Picks the object       |
+|   4    |                                                      | conveyor stops          |
+|   5    |                                                      |  senses the shape       |
+|   6    |  Instruct to move to the desired location            |                         | 
+|   7    |                                                      |   recieves the command  |
+|   8    |                                                      |   Places the object     |
 
 
 
