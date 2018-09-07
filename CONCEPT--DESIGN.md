@@ -87,16 +87,16 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ### Design consists of the following features:-	
 
-1)  Wheels with belt for movement.
+1) 4 wheel mechanism is used for movement.
 
-2) Magnetic arm can be used to hold the objects.
+2) End effector with grippers can be used to hold the objects.
 
-3) Arm positions can be controlled by bluetooth module.
+3) Arm positions can be controlled by WIFI module.
 
-4) I R sensors can be used for shape sensing.
+4) Ultrasonic sensing can be used as a mean for object shape sensing.
 
 
-		
+![](https://user-images.githubusercontent.com/42509446/45242195-bf951c80-b30c-11e8-803b-733321c12046.jpg)		
  
      
         
