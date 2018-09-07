@@ -27,22 +27,20 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ##  1) Movement of chassis:-
 
-   |  USER INSTRUCTIONS                       |           ROBOT ACTIONS      |
-   |:----------------------------------------:|:----------------------------:|
-   | Instruct the bot to move to the          | Receive the command          |
-   | specifed direction(left,right,front,back)| Accepts the command          | 
-   |                                          | Moves to the specified direction|
+   |  USER INSTRUCTIONS                       |           ROBOT ACTIONS                                 |
+   |:----------------------------------------:|:-------------------------------------------------------:|
+   | Instruct the bot to move to the          | Receive the command                                     |
+   | specifed direction(left,right,front,back)| Accepts the command and moves to the specified direction|
 
 ## 2)Pick and place:-
-   |  User instructions           |  Robot actions          |
-   |:----------------------------:|:------------------------:|
-   |  Instruct to pick            |  Recieves the command   |
-   |                              |  Picks the object       |
-   |                              |  Senses the shape       |
-   |                              |  Conveyor stops         |
-   |  Instruct to move to the     |                         |
-   |  desired location            |   recieves the command  |
-   |                              |   Places the object     |
+   |  User instructions                                   |  Robot actions          |
+   |:----------------------------------------------------:|:-----------------------:|
+   |  Instruct to pick                                    |  Recieves the command   |
+   |                                                      |  Picks the object       |
+   |                                                      | conveyor stops          |
+   |                                                      |  senses the shape       |
+   |  Instruct to move to the desired location            |   recieves the command  |
+   |                                                      |   Places the object     |
 
 
 
