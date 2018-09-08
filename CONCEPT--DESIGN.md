@@ -14,6 +14,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 3) Display the output of sorting shapes.
 
 
+
 ##  👍 USE CASE DIAGRAM:-
 
 ![](https://user-images.githubusercontent.com/42509446/45241283-6d9ec780-b309-11e8-8d20-02f4a1da92d5.png)
@@ -25,7 +26,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## 👍 **INTERACTIONS:-**
 
-##  1) Movement of chassis:-
+##  1) Movement of the bot from conveyor to the bins:-
 
 | STEPS  |  USER INSTRUCTIONS                       |           ROBOT ACTIONS                                 |
 |:------:|:----------------------------------------:|:-------------------------------------------------------:|
