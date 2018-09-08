@@ -17,43 +17,10 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ##  👍 USE CASE DIAGRAM:-
 
-![](https://user-images.githubusercontent.com/42509446/45241283-6d9ec780-b309-11e8-8d20-02f4a1da92d5.png)
-
-
-
-
 
 
 ## 👍 **INTERACTIONS:-**
 
-##  1) Movement of the bot from conveyor to the bins:-
-
-| STEPS  |  USER INSTRUCTIONS                       |           ROBOT ACTIONS                                 |
-|:------:|:----------------------------------------:|:-------------------------------------------------------:|
-|    1   | Instruct the bot to move to the          |                                                         |
-|    2   |                                          | Receive the command                                     |
-|    3   | specifed direction(left,right,front,back)|                                                         |
-|    4   |                                          | Accepts the command and moves to the specified direction|
-
-
-## 2)Pick and place:-
-|  STEPS |  User instructions                                   |  Robot actions          |
-|:------:|:----------------------------------------------------:|:-----------------------:|
-|   1    |  Instruct to pick                                    |                         |
-|   2    |                                                      |  Recieves the command   |
-|   3    |                                                      |  Picks the object       |
-|   4    |                                                      | conveyor stops          |
-|   5    |                                                      |  senses the shape       |
-|   6    |  Instruct to move to the desired location            |                         | 
-|   7    |                                                      |   recieves the command  |
-|   8    |                                                      |   Places the object     |
-
-
-
-## 👍 **BLACK BOX REPRESENTATION**:-
-
-
-![](https://user-images.githubusercontent.com/42507841/45240113-1e569800-b305-11e8-8ccf-5acbfb912767.png)
 
 
 ## 👍 **GLASS BOX REPRESENTATION**:-
