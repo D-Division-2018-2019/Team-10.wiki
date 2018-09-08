@@ -86,6 +86,18 @@ Reliability
 
     Android Mobile Phone Controlled Bluetooth Pick and Place Robot
 
+11. https://www.youtube.com/watch?v=syLq2XjNVJA
+
+    Robotic arm with magnetic end effector.
+
+12. https://www.youtube.com/watch?v=syLq2XjNVJA
+
+   Robotic arm with ditachable claw.
+
+13. https://www.youtube.com/watch?v=EuunISoaizk 
+
+   Robotic arm operated with joystick.
+
 
 
 ## _Basic drawbacks based on existing solutions_
