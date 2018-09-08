@@ -1,17 +1,17 @@
 ##  👍 PROBLEM DEFINITION
 
 
-Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of rs 4000 and must weigh at most 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. The arm should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins.
+Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of rs 4000 and must weigh at most 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The arm should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins all by its own under the programmed instructions of the user.Finally it should display output of the count of sorted shapes in their respective bins.
 
 
 
 ## 👍  **FUNCTIONS TO BE PERFORMED:-**
   
-1) Movement of chassis(Base).
+1) Movement of the bot from conveyor to respective bins.
 
 2) Pick and place object.
 
-3) Sensing shape by end effector.
+3) Display the output of sorting shapes.
 
 
 ##  👍 USE CASE DIAGRAM:-
