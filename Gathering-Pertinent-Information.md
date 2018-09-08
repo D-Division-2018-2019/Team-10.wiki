@@ -133,14 +133,14 @@ The pick and place robots which are built require lot of capital investment, whi
 
 # **Sub components**
 
-## MICROCONTROLLER(8091)[5]
+## MICROCONTROLLER(8091)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KL_Zilog_Z180_DIP.jpg/1200px-KL_Zilog_Z180_DIP.jpg)
 **fig 1. AT89S52 (8051 Microcontroller)**[5.1]
 
 
 
-Low power, high performance CMOS 8-bit microcontroller with 8KB of ISP flash memory. the devise uses micro chip high density, non-volatile memory technology and is compatible with the industry standard 80C51 instructions set and pin out. On-chip flash allows the program memory to be reprogrammed in system or by a conventional non-volatile memory programmer. This power mircocontroller is suitable for many embedded control applications.
+Low power, high performance CMOS 8-bit microcontroller with 8KB of ISP flash memory. the devise uses micro chip high density, non-volatile memory technology and is compatible with the industry standard 80C51 instructions set and pin out. On-chip flash allows the program memory to be reprogrammed in system or by a conventional non-volatile memory programmer. This power mircocontroller is suitable for many embedded control applications.[5]
 
 Programme memory type - flash 
 
@@ -155,45 +155,45 @@ operating voltage range - 4 to 5.5
 pin count - 44
 
 
-## ROBOTIC CHASSIS[6]
+## ROBOTIC CHASSIS
 
 ![](https://embedjournal.com/assets/posts/hardware/2013-06-11-how-to-make-chassis/chassis-6.jpg)
 
 **fig 2. Robotic Chassis**[6.1]
 
-The main body of the chassis is made of two layer Laser-Cut Clear-Acrylic sheet and can hold two gear motors on either sides. The chassis has enough holes and openings for mounting battery holder, Motor Drivers, and also an arduino board. The design is such that the wires can be neatly hidden under the modules and top deck. This kit can be used to build a robot for distance sensing, Obstacle Avoidance, Line follower, Flame Detector, Speed Tester, Wireless remote controlled Car, and any other creative works you can think of.
+The main body of the chassis is made of two layer Laser-Cut Clear-Acrylic sheet and can hold two gear motors on either sides. The chassis has enough holes and openings for mounting battery holder, Motor Drivers, and also an arduino board. The design is such that the wires can be neatly hidden under the modules and top deck. This kit can be used to build a robot for distance sensing, Obstacle Avoidance, Line follower, Flame Detector, Speed Tester, Wireless remote controlled Car, and any other creative works you can think of.[6]
 
 
-## RF TX RX[7]
+## RF TX RX
 
 
 ![](https://hallroad.org/wp-content/uploads/2018/03/1871-1.jpg)
 **fig 3.RF Tx Rx**[7.1]
 
-The RF module, as the name suggests, operates at Radio Frequency. The corresponding frequency range varies between 30 kHz & 300 GHz. In this RF system, the digital data is represented as variations in the amplitude of carrier wave. This kind of modulation is known as Amplitude Shift Keying (ASK).This RF module comprises of an RF Transmitter and an RF Receiver. The transmitter/receiver (Tx/Rx) pair operates at a frequency of 434 MHz.
+The RF module, as the name suggests, operates at Radio Frequency. The corresponding frequency range varies between 30 kHz & 300 GHz. In this RF system, the digital data is represented as variations in the amplitude of carrier wave. This kind of modulation is known as Amplitude Shift Keying (ASK).This RF module comprises of an RF Transmitter and an RF Receiver. The transmitter/receiver (Tx/Rx) pair operates at a frequency of 434 MHz.[7]
 
-## DC MOTOR[8]
+## DC MOTOR
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpDARa2zszIWCqKlH2qNwFbKguM-94m1s9qE8P-1axh2D3u3-)
 **fig 4.DC Motor**[8.1]
 
-An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.There is no basic difference in the construction of a DC generator and a DC motor. In fact, the same d.c. machine can be used interchangeably as a generator or as a motor.D.C. motors are as popular as 3-phase induction motors.
+An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.There is no basic difference in the construction of a DC generator and a DC motor. In fact, the same d.c. machine can be used interchangeably as a generator or as a motor.D.C. motors are as popular as 3-phase induction motors.[8]
 
-## MOTOR DRIVER IC[9]
+## MOTOR DRIVER IC
   
 ![](https://media.rs-online.com/t_large/F1891217-01.jpg)
 **fig 5.Motor Driver IC**[9.1]
 
-A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc.Motor Driver ICs are primarily used in autonomous robotics only. Also most microprocessors operate at low voltages. 
+A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc.Motor Driver ICs are primarily used in autonomous robotics only. Also most microprocessors operate at low voltages. [9]
 
-## **SERVO MOTOR**[10]
+## **SERVO MOTOR**
 
 ![](http://2.bp.blogspot.com/-WKJtGCSAM9w/T56MCx-j-aI/AAAAAAAAAOU/zFUT4ZBWQb4/s1600/servo.jpg)
 
 **fig 6. Servo motor**[10.1]
 
 Servo motors are motors combined with a sensor, so that the position/velocity/torque of the motor at a given instance can be measured and corrected using the fundamentals of control systems.
-Robots are designed in such a way that the are able to perform a wide variety of tasks. Move from one point to another at different speeds. Pick objects from any random point and place it at any other point. So, while doing this the speed and position of the must be precisely controlled. This can be achieved using servo motors.
+Robots are designed in such a way that the are able to perform a wide variety of tasks. Move from one point to another at different speeds. Pick objects from any random point and place it at any other point. So, while doing this the speed and position of the must be precisely controlled. This can be achieved using servo motors.[10]
 
 
 
@@ -220,7 +220,7 @@ An IC socket, or integrated circuit socket, is used in devices that contain an i
 •  SIP Sockets
 •  Test & Burn
 
-## **Bluetooth Device**[14]
+## **Bluetooth Device**
 
 ![](https://storage.googleapis.com/stateless-www-faranux-com/2016/12/other_1-5810-75078-1-zoom.jpg)
 
@@ -229,10 +229,10 @@ An IC socket, or integrated circuit socket, is used in devices that contain an i
 The Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation
 with complete 2.4GHz radio transceiver and base band.It uses CSR Blue core 04-External single chip Bluetooth system
 with CMOS technologyand with AFH (Adaptive Frequency Hopping Feature). It has a footprint as small
-as12.7mmx27mm.
+as12.7mmx27mm.[14]
 
 
-## **Arduino Programmer**[14]
+## **Arduino Programmer**
 Arduino is an open-source computer hardware and software company, work and usercommunity that designs and
 manufactures kits for building digital devices and interactiveobjects that can sense and control the physical world.
 Arduino boards may be purchasedpreassembled, or as do-it-yourself kits; at the same time, the hardware design
@@ -240,10 +240,10 @@ informationis available for those who would like to assemble an Arduino from scr
 circuits. The boards feature serial communications interfaces, including USBon some models, for loading programs
 from personal computers. For programming themicrocontrollers, the Arduino platform provides an integrated
 development environment(IDE) based on the Processing work, which includes support for C and C++ programming
-languages.
+languages.[14]
 
 
-## **Blue control**[14]
+## **Blue control**
 
 ![](https://www.researchgate.net/profile/K_Nithiyananthan/publication/279941470/figure/fig3/AS:284571913474049@1444858639067/Bluetooth-Remote-Control-Interface-Blue-Control-V20.png)
 
@@ -252,22 +252,22 @@ languages.
 Blue Control is a universal Remote Control for Blue-Tooth enabled serial device ssuch as Blue Tooth modules
 connected to a micro-controller. For each button pressed the corresponding ASCII code for the label will be sent. For
 example pressing buttons A-H will send the characters "a" - "h". The up, down, left, right, and center buttons will send
-"U","D","L","R", and "C" characters. 
+"U","D","L","R", and "C" characters.[14] 
 
-## **STEPPER MOTOR**[16]
+## **STEPPER MOTOR**
 
 ![](https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
 
 **fig .10 Stepper motor**[16.1]
-Robotics is a field where stepper motors have great importance. As it requires very precise movements. It delivers precise control with smallest possible step angle. Model of permanent magnet stepper motor is stimulated using MATLAB Simulink simulation software. It consists of design of power supply circuit, microcontroller, buffer and a driver circuit. The drive system allows movement of the stepper motor to be controlled by selecting half or full step, forward or reverse movement and the  speed in RPM or the fixed number of steps that it should move.
+Robotics is a field where stepper motors have great importance. As it requires very precise movements. It delivers precise control with smallest possible step angle. Model of permanent magnet stepper motor is stimulated using MATLAB Simulink simulation software. It consists of design of power supply circuit, microcontroller, buffer and a driver circuit. The drive system allows movement of the stepper motor to be controlled by selecting half or full step, forward or reverse movement and the  speed in RPM or the fixed number of steps that it should move.[16]
 
-## **Arduino Boards**[23]
+## **Arduino Boards**
 Arduino board was designed in the Ivrea Interaction Design Institute intended for students without a background in electronics and programming concept. This board started altering to adapt to new requirements and challenges, separating its present from simple 8-bit boards to products for IoT (Internet of Things) applications, 3D printing, wearable, and embedded surroundings. All boards are entirely open-source, allowing users to build them separately and finally adapt them to their exact needs. Over the years the Arduino boards has been used to build thousands of projects, from daily objects to compound scientific instruments. An international community of designers, artists, students, programmers, hobbyists and experts has gotten together around this open source stage, their donations have added up to an unbelievable amount of available knowledge that can be of immense help to beginners and specialists alike.
 
 ## **What are Arduino Boards?**
-Arduino board is an open-source platform used to make electronics projects. It consists of both a microcontroller and a part of the software or Integrated Development Environment (IDE) that runs on your PC, used to write & upload computer code to the physical board.The platform of an Arduino has become very famous with designers or students just starting out with electronics, and for an excellent cause.
+Arduino board is an open-source platform used to make electronics projects. It consists of both a microcontroller and a part of the software or Integrated Development Environment (IDE) that runs on your PC, used to write & upload computer code to the physical board.The platform of an Arduino has become very famous with designers or students just starting out with electronics, and for an excellent cause.[23]
 
-## **Why Arduino Boards are used?**[24]
+## **Why Arduino Boards are used?**
 Arduino board has been used for making different engineering projects and different applications. The Arduino software is very simple to use for beginners, yet flexible adequate for advanced users. It runs windows, Linux and Mac. Teachers and students in the schools utilize it to design low cost scientific instruments to verify the principles of physics and chemistry. There are numerous other microcontroller platforms obtainable for physical computing. 
 Arduino also makes simpler the working process of microcontroller, but it gives some advantages over other systems for teachers, students and beginners.
 •	Inexpensive
@@ -286,7 +286,7 @@ Additionally, Arduino shields are pre built circuit boards used to connect to a 
 •	The Proto Shields
 
 ## **Arduino Shields**
-Arduino and Arduino-compatible boards use printed circuit expansion boards called shields, which plug into the normally supplied Arduino pin headers.[49] Shields can provide motor controls for 3D printing and other applications, Global Positioning System (GPS), Ethernet, liquid crystal display (LCD), or breadboarding (prototyping).  
+Arduino and Arduino-compatible boards use printed circuit expansion boards called shields, which plug into the normally supplied Arduino pin headers.[49] Shields can provide motor controls for 3D printing and other applications, Global Positioning System (GPS), Ethernet, liquid crystal display (LCD), or breadboarding (prototyping). [24] 
 	 
 Multiple shields can be stacked. In this example the top shield contains a solderless breadboard.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Arduino_Protoboard_Shields.jpg/180px-Arduino_Protoboard_Shields.jpg)
