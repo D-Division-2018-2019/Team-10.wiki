@@ -22,8 +22,12 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## 👍 **INTERACTIONS:-**
 
-![](https://user-images.githubusercontent.com/42509446/45255035-3c70d680-b39f-11e8-8507-d5c60bf3276d.png)
 
+|STEPS|	USER INTERACTIONS	|  ROBOT ACTIONS       |
+|:---:|:-----------------------:|:--------------------:|
+|1    |	SWITCH ON	        |                      |
+|2    |                         |RECEIVES THE COMMAND  |
+|3    |	                        |SWITCHES THE ROBOT ON |
 
 ## 👍 **BLACK BOX REPRESENTATION:-**
 
