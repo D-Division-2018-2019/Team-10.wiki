@@ -39,7 +39,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 |Function	  |Mean 1   |	  Mean2        |	Mean 3       |	Mean4          |
 |:---------------:|:-------:|:----------------:|:-------------------:|:---------------:|
-|communication	  |Bluetooth|	WiFi	       |      Wired          |	Remote         |         
+|communication	  |Bluetooth|	WiFi	       |      Wired          |	keypad         |         
 |sensing	  |IR	    |  Ultasonics      |    Light switch     |	               |      
 |Base movement	  |Wheels   |Walking mechanism |   Wheels track      |	               | 
 |Pick and place	  |Gripper  |Magnetic picking  |     Top hook        | Detachable claw |
