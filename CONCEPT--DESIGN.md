@@ -50,6 +50,17 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 |10   |		          |PLACES THE OBJECT INTO THE BINS   |
 |11   |		          |MOVES BACK TO THE CONVEYOR        |
 
+## **TABLE 4**
+### **USE CASE 4 :- DISPLAYING OUTPUT**
+  
+|STEPS|	USER INTERACTIONS |	ROBOT ACTIONS                                         |
+|:---:|:-----------------:|:---------------------------------------------------------:|
+|12   |		          |  DISPLAYS THE COUNT OF BOXES AFTER SORTING BASED ON SHAPES|
+|13   |	SWITCH OFF	  |                                                           |
+|14   |		          |RECEIVES THE COMMAND                                       |
+|15   |		          |STOPS THE PROCESS                                          |
+
+
 
 
 ## 👍 **BLACK BOX REPRESENTATION:-**
