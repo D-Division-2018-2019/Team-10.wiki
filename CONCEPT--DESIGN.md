@@ -21,13 +21,22 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ![](https://user-images.githubusercontent.com/42509446/45254925-244c8780-b39e-11e8-82d3-b708c66cb38b.png)
 
 ## 👍 **INTERACTIONS:-**
-
+## **TABLE 1  USE CASE 1  ACTIVATION**
 
 |STEPS|	USER INTERACTIONS	|  ROBOT ACTIONS       |
 |:---:|:-----------------------:|:--------------------:|
 |1    |	SWITCH ON	        |                      |
 |2    |                         |RECEIVES THE COMMAND  |
 |3    |	                        |SWITCHES THE ROBOT ON |
+
+## **TABLE 1  USE CASE 2  MOVEMENT FROM CONVEYOR TO BINS**
+
+|STEPS|	USER INSTRUCTIONS|	ROBOT ACTIONS      |
+|:---:|:----------------:|:-----------------------:|
+|4    |		         |    SENSES THE ACTUATION |
+|5    |		         |    MOVES TO THE CONVEYOR|
+|6    |		         |    STOPS AT THE CONVEYOR|
+
 
 ## 👍 **BLACK BOX REPRESENTATION:-**
 
