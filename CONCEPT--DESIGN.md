@@ -27,7 +27,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## 👍 **BLACK BOX REPRESENTATION:-**
 
-![](https://user-images.githubusercontent.com/42509446/45254963-7e4d4d00-b39e-11e8-9a96-42dfd2876423.png )
+![](https://user-images.githubusercontent.com/42509446/45267424-a6fe4100-b489-11e8-884b-3113a1d7be1d.png)
 
 
 ## 👍 **GLASS BOX REPRESENTATION**:-
