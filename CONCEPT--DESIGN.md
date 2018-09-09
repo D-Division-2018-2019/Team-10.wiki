@@ -18,7 +18,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ##  👍 USE CASE DIAGRAM:-
 
 
-![](https://user-images.githubusercontent.com/42509446/45254925-244c8780-b39e-11e8-82d3-b708c66cb38b.png)
+![](https://user-images.githubusercontent.com/42509446/45267629-aff11180-b48d-11e8-84e7-1e942dfd5fd9.png)
 
 ## 👍 **INTERACTIONS:-**
 ## **TABLE 1**
