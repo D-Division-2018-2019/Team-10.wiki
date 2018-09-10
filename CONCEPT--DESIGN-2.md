@@ -35,7 +35,7 @@
 
 ## **JUSTIFICATIONS**
 
-### **DESIGN 1 **   
+### **DESIGN 1**   
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
 |:-------------:|:-----------------:|:-------------------:|
