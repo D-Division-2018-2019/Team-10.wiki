@@ -13,6 +13,8 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 3) Display the output of sorting shapes.
 
+4) Switch on/off mechanism.
+
 
 
 ##  👍 USE CASE DIAGRAM:-
