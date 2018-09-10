@@ -12,8 +12,8 @@
 # 👍 Assigned weightages for stated obectives :
 |OBJECTIVES     |  WEIGHTAGE | 
 |:-------------:|:----------:|
-|WIRELESS       |            |
-| LOCOMOTIVE    |            |
+|LOCOMOTIVE     |            |
+| WIRELESS      |            |
 |RUGGED         |            |
 | APPEARANCE    |            |
 |USER FRIENDLY  |            |
@@ -23,14 +23,60 @@
 
 |OBJECTIVES     |     DESIGN IDEA 1 |     DESIGN IDEA 2    |      DESIGN IDEA 3 |    DESIGN IDEA 4|
 |:-------------:|:-----------------:|:--------------------:|:------------------:|:---------------:|
-|WIRELESS       |                   |                      |                    |                 | 
 |LOCOMOTIVE     |                   |                      |                    |                 | 
+| WIRELESS      |                   |                      |                    |                 | 
 |RUGGED         |                   |                      |                    |                 | 
 | APPEARANCE    |                   |                      |                    |                 | 
 |USER FRIENDLY  |                   |                      |                    |                 |
 | + SCORE       |                   |                      |                    |                 | 
 |- SCORE        |                   |                      |                    |                 |
 |TOTAL          |                   |                      |                    |                 |
-         
+
+
+## **JUSTIFICATIONS**
+
+### **DESIGN 1    **    
+
+|OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
+|:-------------:|:-----------------:|:-------------------:|
+|LOCOMOTIVE     |                   |                     |
+|WIRELESS       |                   |                     | 
+|RUGGED         |                   |                     |    
+| APPEARANCE    |                   |                     |    
+|USER FRIENDLY  |                   |                     | 
+
+
+### ** DESIGN 2  **   
+
+|OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
+|:-------------:|:-----------------:|:-------------------:|
+|LOCOMOTIVE     |                   |                     |
+|WIRELESS       |                   |                     | 
+|RUGGED         |                   |                     |    
+| APPEARANCE    |                   |                     |    
+|USER FRIENDLY  |                   |                     | 
+
+
+### **DESIGN 3**       
+
+|OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
+|:-------------:|:-----------------:|:-------------------:|
+|LOCOMOTIVE     |                   |                     |
+|WIRELESS       |                   |                     | 
+|RUGGED         |                   |                     |    
+| APPEARANCE    |                   |                     |    
+|USER FRIENDLY  |                   |                     | 
+
+
+### **DESIGN 4 **      
+
+|OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
+|:-------------:|:-----------------:|:-------------------:|
+|LOCOMOTIVE     |                   |                     |
+|WIRELESS       |                   |                     | 
+|RUGGED         |                   |                     |    
+| APPEARANCE    |                   |                     |    
+|USER FRIENDLY  |                   |                     | 
+
 
 
