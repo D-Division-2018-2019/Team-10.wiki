@@ -35,7 +35,7 @@
 
 ## **JUSTIFICATIONS**
 
-### **DESIGN 1    **    
+### **DESIGN 1 **   
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
 |:-------------:|:-----------------:|:-------------------:|
@@ -46,7 +46,7 @@
 |USER FRIENDLY  |                   |                     | 
 
 
-### ** DESIGN 2  **   
+### **DESIGN 2**   
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
 |:-------------:|:-----------------:|:-------------------:|
@@ -68,7 +68,7 @@
 |USER FRIENDLY  |                   |                     | 
 
 
-### **DESIGN 4 **      
+### **DESIGN 4**      
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION    |
 |:-------------:|:-----------------:|:-------------------:|
