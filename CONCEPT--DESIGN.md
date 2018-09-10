@@ -72,7 +72,6 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 
 
-
 ## 👍  **MORPHOLOGICAL CHART**
 
 |Function	  |Mean 1   |	  Mean2        |	Mean 3       |	Mean4          |
