@@ -50,11 +50,11 @@
  
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION                                                                   |
 |:-------------:|:-----------------:|:----------------------------------------------------------------------------------:|
-|LOCOMOTIVE     |                   | Free wheels help in both easier and faster movement of the robot.                  |
-|WIRELESS       |                   | Both are wireless helping in providing flexibility for a broad sense locomotion    | 
-|RUGGED         |                   | It is stable with a proper base making it rugged and not loose portability factor on repeated usage. |    
-| APPEARANCE    |                   | it is aesthetically pleasing for the audience and the user to define its parts well externally      |    
-|USER FRIENDLY  |                   | It is automated with just a switch on/off mechanism which makes it comparitively user friendly   | 
+|LOCOMOTIVE     |         +19       | Free wheels help in both easier and faster movement of the robot.                  |
+|WIRELESS       |          0        | Both are wireless helping in providing flexibility for a broad sense locomotion    | 
+|RUGGED         |         +3        | It is stable with a proper base making it rugged and not loose portability factor on repeated usage. |    
+| APPEARANCE    |         +10       | it is aesthetically pleasing for the audience and the user to define its parts well externally      |    
+|USER FRIENDLY  |          +3       | It is automated with just a switch on/off mechanism which makes it comparitively user friendly   | 
 
 
 ### **DESIGN 3**       
@@ -72,9 +72,9 @@
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION                                                                  |
 |:-------------:|:-----------------:|:---------------------------------------------------------------------------------:|
-|LOCOMOTIVE     |                   | Free wheels help in both easier and faster movement of the robot.                 |
-|WIRELESS       |                   | Since its wired it is completly contrasting the objective                         | 
-|RUGGED         |                   |  it is quite rugged inaf but the detachable claw cannot be completly trusted for a long run        |    
+|LOCOMOTIVE     |         +9        | Free wheels help in both easier and faster movement of the robot.                 |
+|WIRELESS       |         -7        | Since its wired it is completly contrasting the objective                         | 
+|RUGGED         |         -6        |  it is quite rugged inaf but the detachable claw cannot be completly trusted for a long run        |    
 | APPEARANCE    |                   | it can be quite aesthetically pleasing as compared to the design 3 pattern.       |    
 |USER FRIENDLY  |                   | It is not so user friendly as it takes a longer time to pick spherical objects and hence does not have a proper hold| 
 
