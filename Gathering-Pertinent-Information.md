@@ -132,7 +132,7 @@ The pick and place robots which are built require lot of capital investment, whi
 **fig c. Actuator**[19]
 
 
-![](http://robbtherobotguy.com/wp-content/uploads/2018/02/robotics-6-638.jpg)
+
 
 **fig d. Sensor**[20]
 
