@@ -19,7 +19,7 @@
 |USER FRIENDLY  |     3      |
 
 
-## **PUGH CHART**
+## 👍  **PUGH CHART**
 
 |OBJECTIVES     |     DESIGN IDEA 1 |     DESIGN IDEA 2    |      DESIGN IDEA 3 |    DESIGN IDEA 4|
 |:-------------:|:-----------------:|:--------------------:|:------------------:|:---------------:|
@@ -33,7 +33,10 @@
 |TOTAL          |         23        |          37          |         -          |       -2        |
 
 
-## **JUSTIFICATIONS**
+The best design concept selected is 2 
+
+
+## 👍 **JUSTIFICATIONS**
 
 ### **DESIGN 1**   
 
