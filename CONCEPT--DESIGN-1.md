@@ -106,7 +106,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 1) 4 wheel mechanism is used for movement.
 
-2)Magnet can be used at the end effector to hold metallic objects.  
+2) Magnet can be used at the end effector to hold metallic objects.  
 
 3) Arm positions can be controlled by WIFI module.
 
