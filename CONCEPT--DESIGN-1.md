@@ -118,6 +118,10 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 # 👍 CONCEPT DESIGN 3:-
 
 ### Design consists of the following features:-
+1) Movement is done by the wheels.
+2) Forklift is used to pick and place the objects.
+3) Light switch can be used for object shape sensing.
+4) Arm positions can be controlled through wired device. 
 
 
 ![](https://user-images.githubusercontent.com/42509446/45418634-9f65b480-b6a2-11e8-99c9-1080eb6f57cb.jpg)
@@ -125,7 +129,10 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 # 👍  CONCEPT DESIGN 4 :-
 
 ### Design consists of the following features:-	
-
+1) Movement is done by the wheels.
+2) Top Hook is used to pick the objects.
+3) Light switch can be used for object shape sensing.
+4) Arm positions can be controlled through wired device. 
 
 ![](https://user-images.githubusercontent.com/42509446/45418801-13a05800-b6a3-11e8-940c-b1a38d4af24a.jpg)	
  
@@ -134,7 +141,10 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ### Design consists of following features:-
 
-1)
+1) Movement is done by the slider mechanism.
+2) End effector with grippers can be used to hold the objects.
+3) IR sensors can be used for shape sensing.
+
 
 ![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
 
