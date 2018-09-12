@@ -144,9 +144,13 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ![](https://user-images.githubusercontent.com/42507841/45347480-d5833580-b5c9-11e8-8027-4ef353e829b6.jpg)	
  
      
-        
+ # CONCEPT DESIGN 5 :-      
 
+### Design consists of following features:-
 
+1)
+
+![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
 
 
 
