@@ -117,16 +117,9 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 # 👍 CONCEPT DESIGN 3:-
 
 ### Design consists of the following features:-
-1) A web crawler kind of mechanism is used here for movement.
-
-2) Normal grippers can be used to hold the objects.
-
-3) Movement of the bot can be operated by using joystick commands.
-
-4) I R sensors can be used for shape sensing.
 
 
-![](https://user-images.githubusercontent.com/42509446/45242460-b9537000-b30d-11e8-8cc6-a2e39d009b1e.jpg)
+![](https://user-images.githubusercontent.com/42509446/45418634-9f65b480-b6a2-11e8-99c9-1080eb6f57cb.jpg)
 
 # 👍  CONCEPT DESIGN 4 :-
 
