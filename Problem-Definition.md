@@ -91,7 +91,7 @@ Design a locomotive pick and place robot for a cargo warehouse facility wich sho
 
   ## **VERSION 2. Problem definition(including objectives and constraints)**
 
-Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm, 10cm and 10cm respectively. 
+Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of Rs 4000 and must weigh atmost 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm/10cm/10cm respectively. 
 
 
 # **FUNCTIONS**
