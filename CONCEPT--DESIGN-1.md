@@ -92,8 +92,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 2) End effector with grippers can be used to hold the objects.
 
-
-3) Robot can be switched ON or switched OFF using Bluetooth (blue control).
+3) Actuation process can be achieved by using wifi controlled mobile.
 
 4) I R sensors can be used for shape sensing.
 
@@ -109,7 +108,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 2) End effector with grippers can be used to hold the objects.
 
 3) IR sensors can be used for shape sensing.
-4) Robot can be switched ON or switched OFF using switch.
+4) Actuation process can be achieved by using a bluetooth control mobile.
 
 ![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
 
@@ -122,7 +121,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 3) Light switch can be used for object shape sensing.
 
-4) Robot can be switched ON or switched OFF using  WIFI module. 
+4) Actuation process can be achieved by using  WIFI module. 
 
 
 ![](https://user-images.githubusercontent.com/42509446/45418634-9f65b480-b6a2-11e8-99c9-1080eb6f57cb.jpg)
@@ -136,7 +135,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 3) Light switch can be used for object shape sensing.
  
-4) Robot can be switched ON or switched OFF using  wired device(joystick).
+4) Robot can be controlled by using  wired device(joystick).
 ![](https://user-images.githubusercontent.com/42509446/45418801-13a05800-b6a3-11e8-940c-b1a38d4af24a.jpg)	
  
      
