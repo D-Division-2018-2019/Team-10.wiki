@@ -103,7 +103,7 @@ The best design concept selected is 2
 |              |Material           |       0         |          0          |       0      |      0      |
 |              |Data               |       1         |          0          |       0      |      0      |
 |              |Energy             |       1         |          1          |       1      |      1      |
-|              |spatial arrangement|       0         |          0          |       0|     |      0      |
+|              |spatial arrangement|       0         |          0          |       0      |      0      |
 
 
 ### LOCOMOTIVE UNIT :
