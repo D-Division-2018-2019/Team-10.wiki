@@ -85,5 +85,16 @@ The best design concept selected is 2
 
 ![](https://user-images.githubusercontent.com/42507841/45572467-f5934d00-b886-11e8-82a3-121612395dcd.png)
 
+## **SUB SYSTEMS**
+1) CONTROL UNIT.
+2) LOCOMOTIVE UNIT.
+3) PICK AND PLACE UNIT.
+4) SENSING UNIT.
+5) ELECTRONICS.
+
+
+## **Interactions**
+
+
 
 
