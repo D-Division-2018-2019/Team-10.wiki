@@ -100,19 +100,18 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ![](https://user-images.githubusercontent.com/42509446/45418394-06369e00-b6a2-11e8-932f-7c00b700a2ed.jpg)
 
 
-# 👍  CONCEPT DESIGN 2:-
+# CONCEPT DESIGN 2:-      
 
-### Design consists of the following features:-	
+### Design consists of following features:-
 
-1) 4 wheel mechanism is used for movement.
+1) Movement is done by the slider mechanism.
 
-2) Magnet can be used at the end effector to hold metallic objects.  
+2) End effector with grippers can be used to hold the objects.
 
-3) Robot can be switched ON or switched OFF using  WIFI module.
+3) IR sensors can be used for shape sensing.
+4) Robot can be switched ON or switched OFF using switch.
 
-4) Ultrasonic sensing can be used as a mean for object shape sensing.
-
-![](https://user-images.githubusercontent.com/42507841/45533109-28502d80-b814-11e8-9e52-df7374c5e8fd.jpg)
+![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
 
 # 👍 CONCEPT DESIGN 3:-
 
@@ -141,18 +140,19 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 ![](https://user-images.githubusercontent.com/42509446/45418801-13a05800-b6a3-11e8-940c-b1a38d4af24a.jpg)	
  
      
- # CONCEPT DESIGN 5 :-      
+# 👍  CONCEPT DESIGN 5:-
 
-### Design consists of following features:-
+### Design consists of the following features:-	
 
-1) Movement is done by the slider mechanism.
+1) 4 wheel mechanism is used for movement.
 
-2) End effector with grippers can be used to hold the objects.
+2) Magnet can be used at the end effector to hold metallic objects.  
 
-3) IR sensors can be used for shape sensing.
-4) Robot can be switched ON or switched OFF using switch.
+3) Robot can be switched ON or switched OFF using  WIFI module.
 
-![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
+4) Ultrasonic sensing can be used as a mean for object shape sensing.
+
+![](https://user-images.githubusercontent.com/42507841/45533109-28502d80-b814-11e8-9e52-df7374c5e8fd.jpg)
 
 
 
