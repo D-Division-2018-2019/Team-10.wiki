@@ -103,7 +103,7 @@ The best design concept selected is 2
 | Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
 |              |Material           |       0         |          0          |       0      |      0      |
-|              |Data               |       1         |          0          |       0      |      1      |
+|              |Data               |       1         |          0          |       1      |      0      |
 |              |Energy             |       0         |          0          |       0      |      0      |
 |              |spatial arrangement|       0         |          0          |       0      |      0      |
 
@@ -124,14 +124,14 @@ The best design concept selected is 2
 |                     |Material           |        0        |         1           |      1       |     o       |
 |                     |Data               |        0        |         1           |      1       |     0       |
 |                     |Energy             |        0        |         1           |      1       |     1       |
-|                     |spatial arrangement|        0        |         1           |      1       |     0       |
+|                     |spatial arrangement|        0        |         1           |      0       |     0       |
 
 ### SENSING UNIT :
 | Sensing unit | Input             | Control  unit   | locomotive unit     | Pick and place unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|:-----------:|
-|              |Material           |        0        |         1           |          1          |     o       |
+|              |Material           |        0        |         1           |          1          |     0       |
 |              |Data               |        0        |         0           |          1          |     0       |
-|              |Energy             |        0        |         0           |          1          |     1       |
+|              |Energy             |        0        |         0           |          0          |     1       |
 |              |spatial arrangement|        0        |         0           |          1          |     0       |
 
 ## **GEOMETRIC LAYOUT**
