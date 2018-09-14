@@ -99,34 +99,34 @@ The best design concept selected is 2
 | Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
 |              |Material           |       0         |          0          |       0      |      0      |
-|              |Data               |       1         |          0          |       0      |      1      |
-|              |Energy             |       1         |                                                 |
-|              |spatial arrangement|                                                                    |
+|              |Data               |       1         |          0          |       0      |      0      |
+|              |Energy             |       1         |          1          |       1      |      1      |
+|              |spatial arrangement|       0         |          0          |       0|     |      0      |
 
 
 ### LOCOMOTIVE UNIT :
 |Locomotive unit | Input             | Control  unit   | Pick and place unit | Sensing unit | Electronics |
 |:--------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|                |Material           |                                                                    |
-|                |Data               |                                                                    |
-|                |Energy             |                                                                    |
-|                |spatial arrangement|                                                                    |
+|                |Material           |        0        |          0          |       1      |     0       |
+|                |Data               |        1        |          0          |       0      |     0       |
+|                |Energy             |        0        |          1          |       1      |     1       |
+|                |Spatial arrangement|        0        |          1          |       0      |     0       |
 
 
 ### PICK AND PLACE UNIT :
 
 | Pick and place unit | Input             | Control  unit   | locomotive unit     | Sensing unit | Electronics |
 |:-------------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|                     |Material           |                                                                    |
-|                     |Data               |                                                                    |
-|                     |Energy             |                                                                    |
-|                     |spatial arrangement|                                                                    |
+|                     |Material           |        0        |         1           |      1       |     o       |
+|                     |Data               |        0        |         1           |      1       |     0       |
+|                     |Energy             |        0        |         1           |      1       |     1       |
+|                     |spatial arrangement|        0        |         1           |      1       |     0       |
 
 ### SENSING UNIT :
-|Sensing  unit   | Input             | Control  unit   | Pick and place unit | locomotive  unit | Electronics |
-|:--------------:|:-----------------:|:---------------:|:-------------------:|:----------------:|:-----------:|
-|                |Material           |                                                                        |
-|                |Data               |                                                                        |
-|                |Energy             |                                                                        |
-|                |spatial arrangement|                                                                        |
+| Sensing unit | Input             | Control  unit   | locomotive unit     | Pick and place unit | Electronics |
+|:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|:-----------:|
+|              |Material           |        0        |         1           |          1          |     o       |
+|              |Data               |        0        |         0           |          1          |     0       |
+|              |Energy             |        0        |         0           |          1          |     1       |
+|              |spatial arrangement|        0        |         0           |          1          |     0       |
 
