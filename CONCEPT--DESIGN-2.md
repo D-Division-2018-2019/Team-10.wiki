@@ -83,7 +83,7 @@ The best design concept selected is 2
 
 ## **CLUSTERING OF SUB-SYSTEM**
 
-![](https://user-images.githubusercontent.com/42507841/45569749-1905ca00-b87e-11e8-9de5-749381e6944f.png)
+![](https://user-images.githubusercontent.com/42507841/45572467-f5934d00-b886-11e8-82a3-121612395dcd.png)
 
 
 
