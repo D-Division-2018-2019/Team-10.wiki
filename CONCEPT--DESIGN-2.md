@@ -98,9 +98,9 @@ The best design concept selected is 2
 ### CONTROL UNIT :
 | Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|              |Material           |                                                                    |
-|              |Data               |                                                                    |
-|              |Energy             |                                                                    |
+|              |Material           |       0         |          0          |       0      |      0      |
+|              |Data               |       1         |          0          |       0      |      1      |
+|              |Energy             |       1         |                                                 |
 |              |spatial arrangement|                                                                    |
 
 
