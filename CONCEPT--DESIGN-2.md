@@ -1,7 +1,7 @@
 
 
 
- # 👍 Identified and prioritised objectives :
+ # Identified and prioritised objectives :
 
    1) Locomotive.
    2) Wireless.
@@ -9,7 +9,7 @@
    4) Appearance.
    5) User friendly.
 
-# 👍 Assigned weightages for stated obectives :
+# Assigned weightages for stated obectives :
 |OBJECTIVES     |  WEIGHTAGE | 
 |:-------------:|:----------:|
 |LOCOMOTIVE     |     9      |
@@ -19,7 +19,7 @@
 |USER FRIENDLY  |     3      |
 
 
-## 👍  **PUGH CHART**
+##  **PUGH CHART**
 
 |OBJECTIVES     |     DESIGN IDEA 1 |     DESIGN IDEA 2    |      DESIGN IDEA 3 |    DESIGN IDEA 4|
 |:-------------:|:-----------------:|:--------------------:|:------------------:|:---------------:|
@@ -36,7 +36,7 @@
 The best design concept selected is 2 
 
 
-## 👍 **JUSTIFICATIONS**
+## **JUSTIFICATIONS**
 
 ### **DESIGN 1**   
 
