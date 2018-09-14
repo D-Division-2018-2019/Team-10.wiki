@@ -92,6 +92,8 @@ The best design concept selected is 2
 4) SENSING UNIT.
 5) ELECTRONICS.
 
+## **COMPONENT HIERARCHY** 
+
 
 ## **Interactions between subsystems**
 
@@ -130,3 +132,4 @@ The best design concept selected is 2
 |              |Energy             |        0        |         0           |          1          |     1       |
 |              |spatial arrangement|        0        |         0           |          1          |     0       |
 
+## **GEOMETRIC LAYOUT**
