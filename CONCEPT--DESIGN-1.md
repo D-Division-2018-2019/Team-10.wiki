@@ -81,7 +81,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 |:---------------:|:-------:|:----------------:|:-------------------:|:---------------:|
 |communication	  |Bluetooth|	WiFi	       |      Wired          |	keypad         |         
 |sensing	  |IR	    |  Ultasonics      |    Light switch     |	               |      
-|Base movement	  |Wheels   | Slider mechanism |   Tracked wheels    |                 | 
+|Base movement	  |Wheels   |rack and pinion mechanism |   Tracked wheels    |                 | 
 |Pick and place	  |Gripper  |Magnetic picking  |     Top hook        |   Forklift      |
 
 
@@ -103,7 +103,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ### Design consists of following features:-
 
-1) Movement is done by the slider mechanism.
+1) Movement is done by the rack and pinion mechanism.
 
 2) End effector with grippers can be used to hold the objects.
 
