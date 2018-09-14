@@ -42,18 +42,18 @@ The best design concept selected is 2
 
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION                                                                   |
 |:-------------:|:-----------------:|:----------------------------------------------------------------------------------:|
-|LOCOMOTIVE     |       +9          |   	Track wheels provide easier locomotion than compared to the walking mechanism of a bug bot              |
+|LOCOMOTIVE     |       +9          |   	Track wheels provide easier locomotion                                   |
 |WIRELESS       |        0          | Both are wireless helping in providing flexibility for a broad sense locomotion    |  
 |RUGGED         |      +12          | It is stable with a proper base making it rugged and reusable                      |    
-| APPEARANCE    |       +5          | It appears to be attractive having a magnetic sensing block at the end of arm      |                   
-|USER FRIENDLY  |       -3          | It is comparitively not so user freindly as it involves handling of magnetic arm with external tools                 |
+| APPEARANCE    |       +5          | It appears to be attractive having high rated grippers at the end of arm           |                   
+|USER FRIENDLY  |       -3          | Since its wifi controlled it cannot assure network reliability everywhere          |
 
 
 ### **DESIGN 2**   
  
 |OBJECTIVES     |   SCORE GIVEN     |    JUSTIFICATION                                                                   |
 |:-------------:|:-----------------:|:----------------------------------------------------------------------------------:|
-|LOCOMOTIVE     |         +19       | Free wheels help in both easier and faster movement of the robot.                  |
+|LOCOMOTIVE     |         +19       | Slider mechanism suits for a robotic arm for both easier and faster movement       |
 |WIRELESS       |          0        | Both are wireless helping in providing flexibility for a broad sense locomotion    | 
 |RUGGED         |         +3        | It is stable with a proper base making it rugged and not loose portability factor on repeated usage. |    
 | APPEARANCE    |         +10       | it is aesthetically pleasing for the audience and the user to define its parts well externally      |    
@@ -77,9 +77,9 @@ The best design concept selected is 2
 |:-------------:|:-----------------:|:---------------------------------------------------------------------------------:|
 |LOCOMOTIVE     |         +9        | Free wheels help in both easier and faster movement of the robot.                 |
 |WIRELESS       |         -7        | Since its wired it is completly contrasting the objective                         | 
-|RUGGED         |         -6        |  it is quite rugged inaf but the detachable claw cannot be completly trusted for a long run        |    
+|RUGGED         |         -6        |  it is quite rugged inaf but the hook cannot be completly trusted for a long run  |    
 | APPEARANCE    |         +5        | it can be quite aesthetically pleasing as compared to the design 3 pattern.       |    
-|USER FRIENDLY  |          -3       | It is not so user friendly as it takes a longer time to pick spherical objects and hence does not have a proper hold| 
+|USER FRIENDLY  |          -3       | It is not so user friendly as compared to the datum                               | 
 
 
 
