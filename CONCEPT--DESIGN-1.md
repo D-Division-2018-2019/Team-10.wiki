@@ -112,8 +112,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 4) Ultrasonic sensing can be used as a mean for object shape sensing.
 
-
-![](https://user-images.githubusercontent.com/42509446/45242195-bf951c80-b30c-11e8-803b-733321c12046.jpg)
+![](https://user-images.githubusercontent.com/42507841/45533109-28502d80-b814-11e8-9e52-df7374c5e8fd.jpg)
 
 # 👍 CONCEPT DESIGN 3:-
 
