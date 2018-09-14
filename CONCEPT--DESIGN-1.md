@@ -1,11 +1,11 @@
-##  👍 PROBLEM DEFINITION
+##  PROBLEM DEFINITION
 
 
 Design a locomotive pick and place robot for a cargo warehouse which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of rs 4000 and must weigh at most 2kg. It must be capable of lifting boxes of different shapes (spherical and cuboidal) and sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cm/10cm/10cm respectively. The robot should pick up the boxes from the conveyor belt, sense their shapes and put them in their respective bins all by its own under the programmed instructions of the user.Finally it should display output of the count of sorted shapes in their respective bins.
 
 
 
-## 👍  **FUNCTIONS TO BE PERFORMED:-**
+##  **FUNCTIONS TO BE PERFORMED:-**
   
 1) Movement of the robot from conveyor to respective bins.
 
@@ -17,12 +17,12 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 
 
-##  👍 USE CASE DIAGRAM:-
+##  USE CASE DIAGRAM:-
 
 
 ![](https://user-images.githubusercontent.com/42509446/45267629-aff11180-b48d-11e8-84e7-1e942dfd5fd9.png)
 
-## 👍 **INTERACTIONS:-**
+## **INTERACTIONS:-**
 ## **TABLE 1**
 ### **USE CASE 1 :- ACTIVATION**
 
@@ -65,17 +65,17 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 
 
-## 👍 **BLACK BOX REPRESENTATION:-**
+## **BLACK BOX REPRESENTATION:-**
 
 ![](https://user-images.githubusercontent.com/42509446/45267424-a6fe4100-b489-11e8-884b-3113a1d7be1d.png)
 
 
-## 👍 **GLASS BOX REPRESENTATION**:-
+## **GLASS BOX REPRESENTATION**:-
 
 ![](https://user-images.githubusercontent.com/42509446/45267607-5ee11d80-b48d-11e8-86ba-effbc1b24d24.png)
 
 
-## 👍  **MORPHOLOGICAL CHART**
+##  **MORPHOLOGICAL CHART**
 
 |Function	  |Mean 1   |	  Mean2        |	Mean 3       |	Mean4          |
 |:---------------:|:-------:|:----------------:|:-------------------:|:---------------:|
@@ -85,7 +85,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 |Pick and place	  |Gripper  |Magnetic picking  |     Top hook        |   Forklift      |
 
 
-#  👍 CONCEPT DESIGN 1
+#  CONCEPT DESIGN 1
 
 ### Design consists of the following features:-
 1) Wheels with belt for movement.
@@ -112,7 +112,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
 
-# 👍 CONCEPT DESIGN 3:-
+# CONCEPT DESIGN 3:-
 
 ### Design consists of the following features:-
 1) Wheels are used for movement.
@@ -126,7 +126,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ![](https://user-images.githubusercontent.com/42509446/45418634-9f65b480-b6a2-11e8-99c9-1080eb6f57cb.jpg)
 
-# 👍  CONCEPT DESIGN 4 :-
+#  CONCEPT DESIGN 4 :-
 
 ### Design consists of the following features:-	
 1) Wheels are used for movement.
