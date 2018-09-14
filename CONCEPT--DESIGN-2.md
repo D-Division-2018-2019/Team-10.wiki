@@ -93,8 +93,40 @@ The best design concept selected is 2
 5) ELECTRONICS.
 
 
-## **Interactions**
+## **Interactions between subsystems**
+
+### CONTROL UNIT :
+| Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
+|:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
+|              |Material           |                                                                    |
+|              |Data               |                                                                    |
+|              |Energy             |                                                                    |
+|              |spatial arrangement|                                                                    |
 
 
+### LOCOMOTIVE UNIT :
+|Locomotive unit | Input             | Control  unit   | Pick and place unit | Sensing unit | Electronics |
+|:--------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
+|                |Material           |                                                                    |
+|                |Data               |                                                                    |
+|                |Energy             |                                                                    |
+|                |spatial arrangement|                                                                    |
 
+
+### PICK AND PLACE UNIT :
+
+| Pick and place unit | Input             | Control  unit   | locomotive unit     | Sensing unit | Electronics |
+|:-------------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
+|                     |Material           |                                                                    |
+|                     |Data               |                                                                    |
+|                     |Energy             |                                                                    |
+|                     |spatial arrangement|                                                                    |
+
+### SENSING UNIT :
+|Sensing  unit   | Input             | Control  unit   | Pick and place unit | locomotive  unit | Electronics |
+|:--------------:|:-----------------:|:---------------:|:-------------------:|:----------------:|:-----------:|
+|                |Material           |                                                                        |
+|                |Data               |                                                                        |
+|                |Energy             |                                                                        |
+|                |spatial arrangement|                                                                        |
 
