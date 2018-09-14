@@ -81,5 +81,9 @@ The best design concept selected is 2
 | APPEARANCE    |         +5        | it can be quite aesthetically pleasing as compared to the design 3 pattern.       |    
 |USER FRIENDLY  |          -3       | It is not so user friendly as compared to the datum                               | 
 
+## **CLUSTERING OF SUB-SYSTEM**
+
+![](https://user-images.githubusercontent.com/42507841/45569749-1905ca00-b87e-11e8-9de5-749381e6944f.png)
+
 
 
