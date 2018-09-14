@@ -94,6 +94,8 @@ The best design concept selected is 2
 
 ## **COMPONENT HIERARCHY** 
 
+![](https://user-images.githubusercontent.com/42507841/45576237-00a0aa00-b894-11e8-968c-71cd44ffd19d.png)
+
 
 ## **Interactions between subsystems**
 
