@@ -103,8 +103,8 @@ The best design concept selected is 2
 | Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
 |              |Material           |       0         |          0          |       0      |      0      |
-|              |Data               |       1         |          0          |       0      |      0      |
-|              |Energy             |       1         |          1          |       1      |      1      |
+|              |Data               |       1         |          0          |       0      |      1      |
+|              |Energy             |       0         |          0          |       0      |      0      |
 |              |spatial arrangement|       0         |          0          |       0      |      0      |
 
 
