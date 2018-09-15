@@ -2,7 +2,7 @@
 
 ## **CLUSTERING OF SUB-SYSTEM**
 
-![](https://user-images.githubusercontent.com/42507841/45572467-f5934d00-b886-11e8-82a3-121612395dcd.png)
+![](https://user-images.githubusercontent.com/42507841/45582920-2ea6de00-b8d6-11e8-8c9a-a17977378b99.png)
 
 ## **SUB SYSTEMS**
 
