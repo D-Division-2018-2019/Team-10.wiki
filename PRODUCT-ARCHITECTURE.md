@@ -30,7 +30,7 @@
 |              |Spatial arrangement|       0         |          0          |       0      |
 
 
-JUSTIFICATION 
+JUSTIFICATION:- 
 
 
 1) Control unit sends input data in the form of Bluetooth signal for actuation in response with locomotory unit.(DATA)
@@ -47,7 +47,7 @@ JUSTIFICATION
 |                |Energy             |        0        |          1          |       0      |            
 |                |Spatial arrangement|        0        |          1          |       0      |            
 
-JUSTIFICATION
+JUSTIFICATION:-
  
 
 1) Locomotory unit responses the input data provided by control unit for actuation.(DATA)
@@ -73,7 +73,7 @@ JUSTIFICATION
 |                     |Spatial arrangement|        0        |         1           |      0       |            
 
 
-JUSTIFICATION
+JUSTIFICATION:-
 
 
 1) Pick and place unit receives data  to pick and place the boxes in response to locomotory unit.(DATA)
@@ -92,7 +92,7 @@ JUSTIFICATION
 |              |Spatial arrangement|        0        |         0           |          0          |            
 
 
-JUSTIFICATION
+JUSTIFICATION:-
 
 1)Display unit receives data to display total count of the boxes in response to locomotory unit.(DATA)
 
