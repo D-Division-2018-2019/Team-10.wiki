@@ -162,9 +162,9 @@ JUSTIFICATION
 
 4)Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
 
-5)Sensing unit requires energy for shape sensing in response to pick and place unit.
+5)Sensing unit requires energy for shape sensing in response to pick and place unit.(ENERGY)
 
-6) Pick and place robot is longitudinally aligned to locomotive unit.
+6)Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
   
 
 ### SENSING UNIT :
@@ -182,4 +182,4 @@ JUSTIFICATION
 
 2))Pick and place unit receives data  to pick and place the boxes in response to locomotory unit(DATA)
 
-3)
+
