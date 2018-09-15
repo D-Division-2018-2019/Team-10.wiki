@@ -5,11 +5,14 @@
 ![](https://user-images.githubusercontent.com/42507841/45572467-f5934d00-b886-11e8-82a3-121612395dcd.png)
 
 ## **SUB SYSTEMS**
-1) CONTROL UNIT.
-2) LOCOMOTIVE UNIT.
-3) PICK AND PLACE UNIT.
-4) SENSING UNIT.
-5) ELECTRONICS.
+
+1) Control unit.
+
+2) Pick and place unit.
+
+3) Locomotive and conveyor umit.
+
+4) Display unit.
 
 ## **COMPONENT HIERARCHY** 
 
@@ -19,12 +22,12 @@
 ## **Interactions between subsystems**
 
 ### CONTROL UNIT :
-| Control unit | Input             | Locomotive unit | Pick and place unit | Sensing unit | Electronics |
-|:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|              |Material           |       0         |          0          |       0      |      0      |
-|              |Data               |       1         |          0          |       1      |      0      |
-|              |Energy             |       0         |          0          |       0      |      0      |
-|              |spatial arrangement|       0         |          0          |       0      |      0      |
+| Control unit | Input             | Locomotive unit | Pick and place unit | Display unit |
+|:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
+|              |Material           |       0         |          0          |       0      |      
+|              |Data               |       1         |          0          |       1      |      
+|              |Energy             |       0         |          0          |       0      |  
+|              |spatial arrangement|       0         |          0          |       0      |
 
 
 JUSTIFICATION 
@@ -37,12 +40,12 @@ JUSTIFICATION
 
 
 ### LOCOMOTIVE UNIT :
-|Locomotive unit | Input             | Control  unit   | Pick and place unit | Sensing unit | Electronics |
-|:--------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|                |Material           |        0        |          0          |       1      |     0       |
-|                |Data               |        1        |          1          |       0      |     0       |
-|                |Energy             |        0        |          1          |       0      |     1       |
-|                |Spatial arrangement|        0        |          1          |       0      |     0       |
+|Locomotive unit | Input             | Control  unit   | Pick and place unit | Display unit | 
+|:--------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
+|                |Material           |        0        |          0          |       1      |            
+|                |Data               |        1        |          1          |       0      |            
+|                |Energy             |        0        |          1          |       0      |            
+|                |Spatial arrangement|        0        |          1          |       0      |            
 
 JUSTIFICATION
  
@@ -63,12 +66,12 @@ JUSTIFICATION
 
 ### PICK AND PLACE UNIT :
 
-| Pick and place unit | Input             | Control  unit   | locomotive unit     | Sensing unit | Electronics |
-|:-------------------:|:-----------------:|:---------------:|:-------------------:|:------------:|:-----------:|
-|                     |Material           |        0        |         0           |      1       |     o       |
-|                     |Data               |        0        |         1           |      1       |     0       |
-|                     |Energy             |        0        |         1           |      1       |     1       |
-|                     |spatial arrangement|        0        |         1           |      0       |     0       |
+| Pick and place unit | Input             | Control  unit   | Locomotive unit     | Display unit |
+|:-------------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
+|                     |Material           |        0        |         0           |      1       |            
+|                     |Data               |        0        |         1           |      1       |            
+|                     |Energy             |        0        |         1           |      1       |            
+|                     |spatial arrangement|        0        |         1           |      0       |            
 
 
 JUSTIFICATION
@@ -86,13 +89,13 @@ JUSTIFICATION
 6)Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
   
 
-### SENSING UNIT :
-| Sensing unit | Input             | Control  unit   | locomotive unit     | Pick and place unit | Electronics |
-|:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|:-----------:|
-|              |Material           |        0        |         0           |          1          |     0       |
-|              |Data               |        0        |         0           |          1          |     0       |
-|              |Energy             |        0        |         0           |          0          |     1       |
-|              |spatial arrangement|        0        |         0           |          0          |     0       |
+### DISPLAY UNIT :
+| Display unit | Input             | Control  unit   | locomotive unit     | Pick and place unit | 
+|:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|
+|              |Material           |        0        |         0           |          1          |            
+|              |Data               |        0        |         0           |          1          |            
+|              |Energy             |        0        |         0           |          0          |            
+|              |spatial arrangement|        0        |         0           |          0          |            
 
 ## **GEOMETRIC LAYOUT**
 JUSTIFICATION
