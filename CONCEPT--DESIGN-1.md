@@ -109,8 +109,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 3) IR sensors can be used for shape sensing.
 4) Actuation process can be achieved by using a bluetooth control mobile.
 
-![](https://user-images.githubusercontent.com/42509446/45416725-2bc1a880-b69e-11e8-8f6a-604972cfad81.jpg)
-
+https://user-images.githubusercontent.com/42582162/45581642-ab7a8d80-b8bf-11e8-9ee2-209afb272ad2.jpg
 # CONCEPT DESIGN 3:-
 
 ### Design consists of the following features:-
