@@ -121,8 +121,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 4) Actuation process can be achieved by using  WIFI module. 
 
 
-![](https://user-images.githubusercontent.com/42509446/45418634-9f65b480-b6a2-11e8-99c9-1080eb6f57cb.jpg)
-
+![](https://user-images.githubusercontent.com/42582162/45581683-4bd0b200-b8c0-11e8-9031-2d8d532bbe51.jpg)
 #  CONCEPT DESIGN 4 :-
 
 ### Design consists of the following features:-	
