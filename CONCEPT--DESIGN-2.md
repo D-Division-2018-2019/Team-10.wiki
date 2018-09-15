@@ -156,18 +156,30 @@ JUSTIFICATION
  
 1)The pick and place unit senses the shape of boxes in response to sensing unit(MATERIAL)
 
-2)pick and place unit recieves data  to pick and place the boxes in response to locomotory unit(DATA)
+2)Pick and place unit receives data  to pick and place the boxes in response to locomotory unit(DATA)
 
-3)
+3)Pick and place unit receives the shape sensing data in response with the sensing unit.(DATA)
 
- 
+4)Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
+
+5)Sensing unit requires energy for shape sensing in response to pick and place unit.
+
+6) Pick and place robot is longitudinally aligned to locomotive unit.
+  
 
 ### SENSING UNIT :
 | Sensing unit | Input             | Control  unit   | locomotive unit     | Pick and place unit | Electronics |
 |:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|:-----------:|
-|              |Material           |        0        |         1           |          1          |     0       |
+|              |Material           |        0        |         0           |          1          |     0       |
 |              |Data               |        0        |         0           |          1          |     0       |
 |              |Energy             |        0        |         0           |          0          |     1       |
-|              |spatial arrangement|        0        |         0           |          1          |     0       |
+|              |spatial arrangement|        0        |         0           |          0          |     0       |
 
 ## **GEOMETRIC LAYOUT**
+JUSTIFICATION
+
+1)The pick and place unit senses the shape of boxes in response to sensing unit(MATERIAL)
+
+2))Pick and place unit receives data  to pick and place the boxes in response to locomotory unit(DATA)
+
+3)
