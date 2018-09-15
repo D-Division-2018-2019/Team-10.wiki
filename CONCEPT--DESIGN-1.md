@@ -133,10 +133,5 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 3) Light switch can be used for object shape sensing.
  
 4) Robot can be controlled by using  wired device(joystick).
-![](https://user-images.githubusercontent.com/42582162/45581708-b84bb100-b8c0-11e8-8e43-2d56d453c1d5.jpg)
-     
 
-
-
-
-
+![](![](https://user-images.githubusercontent.com/42582162/45581708-b84bb100-b8c0-11e8-8e43-2d56d453c1d5.jpg)      )
