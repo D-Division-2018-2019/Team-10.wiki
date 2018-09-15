@@ -96,7 +96,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 4) I R sensors can be used for shape sensing.
 
-![](https://user-images.githubusercontent.com/42507841/45581998-fc8d8000-b8c5-11e8-84a8-a32c1874873a.jpg)
+![](https://user-images.githubusercontent.com/42507841/45582118-fd271600-b8c7-11e8-9374-99f0a9e16a3b.jpg)
 
 # CONCEPT DESIGN 2:-      
 
