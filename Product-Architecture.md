@@ -100,6 +100,6 @@ JUSTIFICATION:-
 
 ## **GEOMETRIC LAYOUT**
 
-![](https://user-images.githubusercontent.com/42507841/45912507-52bb6f80-be40-11e8-88dc-e5f2f2a0bb4e.jpg)
+![](https://user-images.githubusercontent.com/42507841/45913825-3297aa80-be58-11e8-9e3a-beb6c2f6026c.jpg)
 
 
