@@ -19,7 +19,7 @@
 |   8  | Motor Clip|     Acrylic Sheet                     |                         |    1               | Pick And Place                |
 |   9  | Screws    |                                       |                         |    14              | Pick And Place                |
 | 10.  | Servo motor | - | 3 |  | Pick and Place
-| 11.  | Microcontroller | Arduino UNO | Arduino Mega 250 | 1 | - |
+| 11.  | Microcontroller | Arduino UNO | Arduino Mega 2560 | 1 | - |
 
 
 
