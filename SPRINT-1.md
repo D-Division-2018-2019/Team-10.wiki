@@ -14,11 +14,11 @@
 |   3  | Gear Link |     Acrylic Sheet                     |                         |    2               | Pick And Place                |
 |   4  | Worm      |     Acrylic Sheet                     |                         |    1               | Pick And Place                |
 |   5  | Worm Wheel|     Acrylic Sheet                     |                         |    2               | Pick And Place                |
-|   6  | DC Motor  |     -                                 |                         |    1               | Pick And Place                |
+|   6  | DC Motor  |     -                                 |                         |    2               | Pick And Place                |
 |   7  | Base      |     Acrylic Sheet                     |                         |    1               | Pick And Place                |
 |   8  | Motor Clip|     Acrylic Sheet                     |                         |    1               | Pick And Place                |
 |   9  | Screws    |                                       |                         |    14              | Pick And Place                |
-
+| 10.  | Servo motor |     3 |  | Pick and Place
 
 
 
