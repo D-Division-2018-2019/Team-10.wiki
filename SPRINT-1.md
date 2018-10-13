@@ -4,5 +4,4 @@
 
 
 # FLOW CHART :
-
-![](https://user-images.githubusercontent.com/42509446/46899524-18c71180-ceb2-11e8-88f2-99f4fb0b925b.jpg)
+![](https://user-images.githubusercontent.com/42509446/46899585-7eb39900-ceb2-11e8-9e0b-2020c4c110b0.jpg)
