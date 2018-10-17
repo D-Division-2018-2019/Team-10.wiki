@@ -14,15 +14,37 @@
 | 3   | Gripper         | Acrylic Sheet |      (18x10x2)mm               | 2       |  Pick And Place      |
 | 4   | Gear Link       | Acrylic Sheet |      (40x6x4)mm                | 2       |  Pick And Place      |
 | 5   | Worm Wheel      | Acrylic Sheet |  (inter 17mm x outer 19mm)     | 2       |  Pick And Place      |
-| 5   | DC Motor       |     -          |                                | 2       | Pick And Place       |
-|   6  | Gripper Base  | Acrylic Sheet  |  (50x40)mm                     | 1       | Pick And Place       |
-|   7  | Motor Clip|     Acrylic Sheet                     |  (30x40)mm                        |    1               | Pick And Place                |
-|   8  | Screws    |                                       |         (3mm )               |    14              | Pick And Place                |
-| 9 | Servo motor | - | 3 |  | Pick and Place
+| 5   | Toy Servo Motor        |     -         |                                | 1       | Pick And Place       |
+|  6  | Gripper Base    | Acrylic Sheet  |  (50x40)mm                     | 1       | Pick And Place       |
+|   7  | Motor Clip     |     Acrylic Sheet|  (30x40)mm                  | 1       | Pick And Place       |
+|   8  | Screws    |                       |         (3mm )          |    14              | Pick And Place   |
+| 9 | Servo motor | -                      |                             |3                 |  | Pick and Place
 | 10 | Microcontroller | Arduino UNO | Arduino Mega 2560 | 1 | Pick And Place |
 | 11 | Breadboard | - | - | 1 | Pick And Place|
 | 12 | Relays | - | - | 2 | Pick And Place |
 |13  |Base Link|  Acrylic Sheet  |                       |          1          |     Pick And Place             |
+
+
+
+
+
+
+
+|s no |  PART NAME    |  MATERIAL USED    | PART DESCRIPTION   |   QUANTITY    |  
+|:---:|:-------------:|:-----------------:|:------------------:|:-------------:|
+| 1   | Front link    | Acrylic           | |  2   | 
+| 2   | Head support    | Acrylic           | |  1   |
+| 3   | Front arm link  | Acrylic           | |  2   |
+| 4   | Back arm link   | Acrylic           | |  2   |
+| 5   | Base clamp      | Acrylic           | |  1   |
+| 6   | Crank           | Acrylic           | |  1   |
+| 7   | Base side       | Acrylic           | |  2   |
+| 8   | Base 1          | Acrylic           | |  1   |
+| 9   | Base 2          | Acrylic           | |  1   |
+| 10  | Dc motor        | | | 1 |
+| 11  | Metal servo motor| | | 2 |
+| 12  | 
+  
 
 
  
