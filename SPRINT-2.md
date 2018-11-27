@@ -1,0 +1,13 @@
+#CIRCUIT DIAGRAM:-
+
+
+
+
+
+#FLOW CHART : 
+
+
+
+# BILL OF MATERIALS : 
+
+
