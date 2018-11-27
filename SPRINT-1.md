@@ -12,12 +12,10 @@
 | 2   | Toy servo motor |  Plastic      | Low weight easy to operate     | 1       |  Pick and place      |
 | 3   | Gripper         | Acrylic Sheet |      (18x10x2)mm               | 2       |  Pick And Place      |
 | 4   | Gear Link       | Acrylic Sheet |      (40x6x4)mm                | 2       |  Pick And Place      |
-| 5   | Worm Wheel      | Acrylic Sheet |  (inter 17mm x outer 19mm)     | 2       |  Pick And Place      |
 | 5   | Toy Servo Motor        |     -         |                                | 1       | Pick And Place       |
 |  6  | Gripper Base    | Acrylic Sheet  |  (50x40)mm                     | 1       | Pick And Place       |
-|   7  | Motor Clip     |     Acrylic Sheet|  (30x40)mm                  | 1       | Pick And Place       |
 |   8  | Screws    |                       |         (3mm )          |    14              | Pick And Place   |
-| 9 | Servo motor | -                      |      (45.3x11.8)mm     |3                 |  | Pick and Place
+| 9 | Metal Servo| -                      |      (45.3x11.8)mm     |2                |  | Pick and Place
 | 10 | Microcontroller | Arduino UNO | Arduino Mega 2560 | 1 | Pick And Place |
 | 11 | Breadboard | - | - | 1 | Pick And Place|
 | 12 | Relays | - | - | 2 | Pick And Place |
