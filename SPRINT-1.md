@@ -1,10 +1,9 @@
 # CIRCUIT DIAGRAM:
 
+![](https://user-images.githubusercontent.com/42582162/49067424-15150180-f24a-11e8-9c26-4458cf33a35e.png)
 
 
-
-# FLOW CHART :
-![](https://user-images.githubusercontent.com/42509446/46899585-7eb39900-ceb2-11e8-9e0b-2020c4c110b0.jpg)
+# FLOW CHART :-
 
 # Bill Of Material :
 |s no | PART NAME       | MATERIAL USED | PART DESCRIPTION               | QUANTITY|FABRICATION PROCESS   |
