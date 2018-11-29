@@ -6,43 +6,19 @@
 # FLOW CHART :-
 
 # Bill Of Material :
-|s no | PART NAME       | MATERIAL USED | PART DESCRIPTION               | QUANTITY|FABRICATION PROCESS   |
-|:---:|:---------------:|:-------------:|:------------------------------:|:-------:|:--------------------:|
-| 1   | Gripper base    | Acrylic sheet | Hard and translucent(40x40x4)mm| 1       |  Pick and place      |
-| 2   | Toy servo motor |  Plastic      | Low weight easy to operate     | 1       |  Pick and place      |
-| 3   | Gripper         | Acrylic Sheet |      (18x10x2)mm               | 2       |  Pick And Place      |
-| 4   | Gear Link       | Acrylic Sheet |      (40x6x4)mm                | 2       |  Pick And Place      |
-| 5   | Toy Servo Motor        |     -         |                                | 1       | Pick And Place       |
-|  6  | Gripper Base    | Acrylic Sheet  |  (50x40)mm                     | 1       | Pick And Place       |
-|   8  | Screws    |                       |         (3mm )          |    14              | Pick And Place   |
-| 9 | Metal Servo| -                      |      (45.3x11.8)mm     |2                |  | Pick and Place
-| 10 | Microcontroller | Arduino UNO | Arduino Mega 2560 | 1 | Pick And Place |
-| 11 | Breadboard | - | - | 1 | Pick And Place|
-| 12 | Relays | - | - | 2 | Pick And Place |
-|13  |Base Link|  Acrylic Sheet  |                       |          1          |     Pick And Place             |
+|s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   |
+|:---:|:---------------:|:-------------:|:------------:|:----------------------:|
+| 1   | Gripper         | Acrylic       |      1       |  Pick and place        |
+| 2   | Arm             | Acrylic       |      1       |  Pick and place        |
+| 3   | Toy Servo       |     -         |      1       |    Pick and place      |
+| 4   | Metal Servo     |     -         |      2       |    Pick and place      |
+| 5   | Jumping Wires   |    -          |      20      |       Pick and place   |
+| 6   |  Copper wires   |    Copper     |      10      |   Pick and place       |
 
 
 
 
 
-
-
-|s no |  PART NAME    |  MATERIAL USED    | PART DESCRIPTION   |   QUANTITY    |  
-|:---:|:-------------:|:-----------------:|:------------------:|:-------------:|
-| 1   | Front link    | Acrylic           |       |  2   | 
-| 2   | Head support    | Acrylic          |  |  1   |
-| 3   | Front arm link  | Acrylic           | |  2   |
-| 4   | Back arm link   | Acrylic           | |  2   |
-| 5   | Base clamp      | Acrylic           | |  1   |
-| 6   | Crank           | Acrylic           | |  1   |
-| 7   | Base side 1     | Acrylic           | (60x68)mm |  2   |
-| 8   | Base 1          | Acrylic           |  |  1   |
-| 9   | Base 2          | Acrylic           | |  1   |
-| 10  | Metal servo motor|  (40x38)mm| | 2 |
-| 11  | Dc motor        | | | 1 |
-| 12  | 
-| 13  | 
-  
 
 
  
