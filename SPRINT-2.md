@@ -13,6 +13,8 @@
 | S No | PART               | MATERIAL          |   QUANTITY     |    PROCESS INVOLVED    |
 | 1    | Rack               | Fibre             |      2         |  Locomotion            |
 | 2    | Gears              | Fibre             |      2         |   Locomotion           |
-| 3    | Base               | Acrylic           |      1         |    Support             |
-| 4    | Aluminium clamp    | Aluminium         |      2         |     Support            |
-| 5    |  
+| 3    | Base               | Acrylic           |      1         |     Locomotion         |
+| 4    | Aluminium clamp    | Aluminium         |      2         |     Locomotion         |
+| 5    | Wooden Base        | Wood              |      1         |     Locomotion         |
+| 6    | Nylon Roads        | Nylon             |      4         |     Locomotion         |
+| 7    | DC Motors          |     -             |      3         |   Locomotion           |
