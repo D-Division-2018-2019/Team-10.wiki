@@ -5,6 +5,8 @@
 
 # FLOW CHART :-
 
+![](https://user-images.githubusercontent.com/42582162/49202642-3cdfa300-f3cb-11e8-869f-0efe17d74c11.png)
+
 # Bill Of Material :
 |s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   |
 |:---:|:---------------:|:-------------:|:------------:|:----------------------:|
