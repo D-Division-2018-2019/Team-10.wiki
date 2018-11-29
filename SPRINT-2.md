@@ -10,4 +10,8 @@
 
 ## BILL OF MATERIALS : 
 
-| S No | 
+| S No | PART               | MATERIAL          |   QUANTITY     |    PROCESS INVOLVED    |
+| 1    | Rack               | Fibre             |      2         |  Locomotion            |
+| 2    | Gears              | Fibre             |      2         |   Locomotion           |
+| 3    | Base               | Acrylic           |      1         |    Support             |
+| 4    | Aluminium clamp    | Aluminium         |      2         |     Support            |
