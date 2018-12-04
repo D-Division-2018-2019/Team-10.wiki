@@ -9,14 +9,14 @@
 ![](https://user-images.githubusercontent.com/42582162/49202642-3cdfa300-f3cb-11e8-869f-0efe17d74c11.png)
 
 # Bill Of Material :
-|s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   |
-|:---:|:---------------:|:-------------:|:------------:|:----------------------:|
-| 1   | Gripper         | Acrylic       |      1       |  Pick and place        |
-| 2   | Arm             | Acrylic       |      1       |  Pick and place        |
-| 3   | Toy Servo       |     -         |      1       |    Pick and place      |
-| 4   | Metal Servo     |     -         |      2       |    Pick and place      |
-| 5   | Jumping Wires   |    -          |      20      |       Pick and place   |
-| 6   |  Copper wires   |    Copper     |      10      |   Pick and place       |
+|s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   | DESCRIPTION |
+|:---:|:---------------:|:-------------:|:------------:|:----------------------:|:-----------:|
+| 1   | Gripper         | Acrylic       |      1       |  Pick and place        |      -      |
+| 2   | Arm             | Acrylic       |      1       |  Pick and place        |      -      |
+| 3   | Toy Servo       |     -         |      1       |    Pick and place      |    10*16    |
+| 4   | Metal Servo     |     -         |      2       |    Pick and place      |    20*22    |
+| 5   | Jumping Wires   |    -          |      20      |       Pick and place   |      -      |
+| 6   |  Copper wires   |    Copper     |      10      |   Pick and place       |      -      |
 
 # **BUILDING PHASE**
 
