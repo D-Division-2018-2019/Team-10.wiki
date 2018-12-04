@@ -1,3 +1,4 @@
+# **PLANNING PHASE:**
 ## CIRCUIT DIAGRAM :
 ![](https://user-images.githubusercontent.com/42582162/49427730-1b672880-f7ca-11e8-8b6d-f154812520f0.png)
 
@@ -12,3 +13,6 @@
 |1      | IR Sensors      |       -          |       2         |    Sensing        |
 |2      |  Objects        |     Acrylic      |       10        | Pick and place    |
 |3      |  Bins           |    plastic       |       2         |    Placing        |
+
+
+# **BUILDING PHASE:**
