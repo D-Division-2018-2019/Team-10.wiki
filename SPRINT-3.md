@@ -1,5 +1,5 @@
 ## CIRCUIT DIAGRAM :
-![](https://user-images.githubusercontent.com/42582162/49426986-27ea8180-f7c8-11e8-8c0a-74326cf7d330.png)
+![](https://user-images.githubusercontent.com/42582162/49427387-384f2c00-f7c9-11e8-8c71-b123f5300811.png)
 
 ## FLOW CHART :
 
