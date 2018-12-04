@@ -1,5 +1,7 @@
-## FLOW CHART :
+## CIRCUIT DIAGRAM :
 
+
+## FLOW CHART :
 
 
 
@@ -7,6 +9,6 @@
 
 | S.No  | PART            | MATERIAL         | QUANTITY        | PROCESS INVOLVED  |
 |:-----:|:---------------:|:----------------:|:---------------:|:-----------------:|
-|1      |Gravity Follower | Acrylic          |       1         |
-|2      |Objects          | 
-|3      |Bins             | Foam Sheet       |       2         |                   |
+|1      | IR Sensors      |       -          |       2         |    Sensing        |
+|2      |  Objects        |   Acrylic        |       10        | Pick and place    |
+|3      |  Bins           | Foam Sheet       |       2         |    Placing        |
