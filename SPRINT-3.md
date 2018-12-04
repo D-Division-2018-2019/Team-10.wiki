@@ -10,5 +10,5 @@
 | S.No  | PART            | MATERIAL         | QUANTITY        | PROCESS INVOLVED  |
 |:-----:|:---------------:|:----------------:|:---------------:|:-----------------:|
 |1      | IR Sensors      |       -          |       2         |    Sensing        |
-|2      |  Objects        |   Acrylic        |       10        | Pick and place    |
-|3      |  Bins           | Foam Sheet       |       2         |    Placing        |
+|2      |  Objects        |     Acrylic      |       10        | Pick and place    |
+|3      |  Bins           |    plastic       |       2         |    Placing        |
