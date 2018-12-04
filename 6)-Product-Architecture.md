@@ -16,7 +16,7 @@
 
 ## **COMPONENT HIERARCHY** 
 
-![](https://user-images.githubusercontent.com/42507841/45576237-00a0aa00-b894-11e8-968c-71cd44ffd19d.png)
+![inkedflowchart new](https://user-images.githubusercontent.com/42582162/49427594-b27fb080-f7c9-11e8-8726-2bc3b24d1417.jpg)
 
 
 ## **Interactions between subsystems**
