@@ -21,6 +21,8 @@
 # **BUILDING PHASE**
 
 
+# **3D MODEL**
+![](https://user-images.githubusercontent.com/42507841/49460006-5abb6680-f816-11e8-8dae-95a94237c522.png)
 
 
 
