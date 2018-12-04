@@ -9,8 +9,6 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## **FUNCTIONS**:
 * Pick and place the object from specified location.
-* Sense the shape of the object and segregate on the basis on shape.
-
-# ## **CONCLUSION:**
+* Sense the shape of the object and segregate on the basis on shape
 
   
