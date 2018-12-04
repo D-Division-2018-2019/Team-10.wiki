@@ -12,7 +12,7 @@
 
 3) Locomotive and conveyor unit.
 
-4) Display unit.
+
 
 ## **COMPONENT HIERARCHY** 
 
@@ -22,13 +22,12 @@
 ## **Interactions between subsystems**
 
 ### CONTROL UNIT :
-| Control unit | Input             | Locomotive unit | Pick and place unit | Display unit |
-|:------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
-|              |Material           |       0         |          0          |       0      |      
-|              |Data               |       1         |          0          |       1      |      
-|              |Energy             |       0         |          0          |       0      |  
-|              |Spatial arrangement|       0         |          0          |       0      |
-
+| Control unit | Input             | Locomotive unit | Pick and place unit | 
+|:------------:|:-----------------:|:---------------:|:-------------------:|
+|              |Material           |       0         |          0          |      
+|              |Data               |       1         |          0          |      
+|              |Energy             |       0         |          0          |  
+|              |Spatial arrangement|       0         |          0          |
 
 JUSTIFICATION:- 
 
@@ -40,12 +39,12 @@ JUSTIFICATION:-
 
 
 ### LOCOMOTIVE UNIT :
-|Locomotive unit | Input             | Control  unit   | Pick and place unit | Display unit | 
-|:--------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
-|                |Material           |        0        |          0          |       0      |            
-|                |Data               |        1        |          1          |       0      |            
-|                |Energy             |        0        |          1          |       0      |            
-|                |Spatial arrangement|        0        |          1          |       0      |            
+|Locomotive unit | Input             | Control  unit   | Pick and place unit |  
+|:--------------:|:-----------------:|:---------------:|:-------------------:|
+|                |Material           |        0        |          0          |             
+|                |Data               |        1        |          1          |            
+|                |Energy             |        0        |          1          |             
+|                |Spatial arrangement|        0        |          1          |            
 
 JUSTIFICATION:-
  
@@ -65,12 +64,12 @@ JUSTIFICATION:-
 
 ### PICK AND PLACE UNIT :
 
-| Pick and place unit | Input             | Control  unit   | Locomotive unit     | Display unit |
-|:-------------------:|:-----------------:|:---------------:|:-------------------:|:------------:|
-|                     |Material           |        0        |         0           |      0       |            
-|                     |Data               |        0        |         1           |      0       |            
-|                     |Energy             |        0        |         1           |      0       |            
-|                     |Spatial arrangement|        0        |         1           |      0       |            
+| Pick and place unit | Input             | Control  unit   | Locomotive unit     | 
+|:-------------------:|:-----------------:|:---------------:|:-------------------:|
+|                     |Material           |        0        |         0           |            
+|                     |Data               |        0        |         1           |             
+|                     |Energy             |        0        |         1           |             
+|                     |Spatial arrangement|        0        |         1           |             
 
 
 JUSTIFICATION:-
@@ -82,19 +81,6 @@ JUSTIFICATION:-
 
 3) Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
   
-
-### DISPLAY UNIT :
-| Display unit | Input             | Control  unit   |  Locomotive unit    | Pick and place unit | 
-|:------------:|:-----------------:|:---------------:|:-------------------:|:-------------------:|
-|              |Material           |        0        |         0           |          0          |            
-|              |Data               |        1        |         0           |          0          |            
-|              |Energy             |        0        |         0           |          0          |            
-|              |Spatial arrangement|        0        |         0           |          0          |            
-
-
-JUSTIFICATION:-
-
-1)Display unit receives data to display total count of the boxes in response to locomotory unit.(DATA)
 
 
 
