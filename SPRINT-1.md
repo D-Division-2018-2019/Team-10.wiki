@@ -18,6 +18,7 @@
 | 5   | Jumping Wires   |    -          |      20      |       Pick and place   |
 | 6   |  Copper wires   |    Copper     |      10      |   Pick and place       |
 
+# **BULIDING PHASE**
 
 
 
