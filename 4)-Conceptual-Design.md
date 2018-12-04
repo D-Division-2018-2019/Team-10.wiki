@@ -72,7 +72,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 
 ## **GLASS BOX REPRESENTATION**:-
 
-![](https://user-images.githubusercontent.com/42509446/45267607-5ee11d80-b48d-11e8-86ba-effbc1b24d24.png)
+![](https://user-images.githubusercontent.com/42507841/49459746-c5b86d80-f815-11e8-8bf1-ff6e993bdde1.jpg)
 
 
 ##  **MORPHOLOGICAL CHART**
@@ -107,7 +107,7 @@ Design a locomotive pick and place robot for a cargo warehouse which should be w
 2) End effector with grippers can be used to hold the objects.
 
 3) IR sensors can be used for shape sensing.
-4) Actuation process can be achieved by using a bluetooth control mobile.
+4) Actuation process can be achieved by using switch.
 
 ![](https://user-images.githubusercontent.com/42507841/45582069-357a2480-b8c7-11e8-9b62-c49df31c6b44.jpg)
 # CONCEPT DESIGN 3:-
