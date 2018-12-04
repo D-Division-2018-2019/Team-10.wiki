@@ -1,4 +1,4 @@
- # **SPRINT 1 PLANNING PHASE**:
+ # **PLANNING PHASE**:
 ##  CIRCUIT DIAGRAM:
 
 ![](https://user-images.githubusercontent.com/42582162/49067424-15150180-f24a-11e8-9c26-4458cf33a35e.png)
@@ -18,7 +18,7 @@
 | 5   | Jumping Wires   |    -          |      20      |       Pick and place   |
 | 6   |  Copper wires   |    Copper     |      10      |   Pick and place       |
 
-# **BULIDING PHASE**
+# **BUILDING PHASE**
 
 
 
