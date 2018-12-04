@@ -1,4 +1,5 @@
-# CIRCUIT DIAGRAM:
+ # **SPRINT 1 PLANNING PHASE**:
+##  CIRCUIT DIAGRAM:
 
 ![](https://user-images.githubusercontent.com/42582162/49067424-15150180-f24a-11e8-9c26-4458cf33a35e.png)
 
