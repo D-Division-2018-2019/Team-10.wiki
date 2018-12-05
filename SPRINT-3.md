@@ -14,5 +14,6 @@
 |2      |  Objects        |     Acrylic      |       10        | Pick and place    |
 |3      |  Bins           |    plastic       |       2         |    Placing        |
 
-
+# **BUILDING PHASE:**
+![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
 # **BUILDING PHASE:**
