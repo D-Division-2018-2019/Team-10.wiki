@@ -23,3 +23,6 @@
 
 # **BUILDING PHASE:**
 ![](http://rarecomponents.com/store/image/cache/data/729_13-500x500.JPG)
+
+
+![](https://user-images.githubusercontent.com/42582162/49488720-dd234500-f86d-11e8-9159-319b15fa611e.jpeg)
