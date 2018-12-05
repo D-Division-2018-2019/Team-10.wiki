@@ -22,3 +22,4 @@
 | 7    | DC Motors          |     -             |      3         |   Locomotion           |
 
 # **BUILDING PHASE:**
+![](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
