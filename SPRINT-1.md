@@ -25,6 +25,8 @@
  # **ARM:-**
 ![](https://user-images.githubusercontent.com/42507841/49460006-5abb6680-f816-11e8-8dae-95a94237c522.png)
 
+![](https://user-images.githubusercontent.com/42582162/49488442-b57fad00-f86c-11e8-82a8-fdb089950804.jpeg)
+
 # **GRIPPER:-**
 ![](https://user-images.githubusercontent.com/42582162/49464644-79732a80-f821-11e8-97a3-c70daed32c20.png)
 
